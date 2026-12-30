@@ -25,7 +25,7 @@ jobs:
 
       - name: Visit and wake Streamlit app
         env:
-          STREAMLIT_APP_URL: ${{ vars.STREAMLIT_APP_URL || 'https://tugas3ir.streamlit.app/' }}
+          STREAMLIT_APP_URL: ${{ vars.STREAMLIT_APP_URL || 'https://sciseek.streamlit.app/' }}
         run: |
           python - <<'EOF'
           import os

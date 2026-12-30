@@ -1,5 +1,7 @@
 # Tugas 3 Temu Kembali Informasi
 
+Prototipe daring: https://sciseek.streamlit.app/
+
 Proyek ini merupakan lanjutan dari Tugas 1 dan Tugas 2 pada mata kuliah Temu Kembali Informasi. Sistem mengimplementasikan Semantic Search berbasis embedding Sentence Transformers, membandingkannya dengan metode klasik Tugas 2 (TF-IDF/VSM dan BM25), serta menambahkan pengayaan Opsi 1 berupa Hybrid Search (BM25 + Semantic Search menggunakan Reciprocal Rank Fusion / RRF).
 
 ## Struktur Folder

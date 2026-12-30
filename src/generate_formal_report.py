@@ -1055,7 +1055,7 @@ if r_sem is not None:
     <thead><tr><th style="width:36%">Berkas</th><th style="width:64%">Lokasi</th></tr></thead>
     <tbody>
       <tr><td>Repositori kode GitHub</td><td>https://github.com/Xwafcode/tugas3IR</td></tr>
-      <tr><td>Prototipe daring Streamlit</td><td>https://tugas3ir.streamlit.app/ (atau URL hasil deploy)</td></tr>
+      <tr><td>Prototipe daring Streamlit</td><td>https://sciseek.streamlit.app/</td></tr>
       <tr><td>Dataset 144 dokumen</td><td><code>data/dataset_crawling_ir.csv</code></td></tr>
       <tr><td>Embedding dokumen (144 x 384)</td><td><code>data/doc_embeddings.npy</code></td></tr>
       <tr><td>Notebook lengkap</td><td><code>TUGAS3_NAWAF_433.ipynb</code></td></tr>
