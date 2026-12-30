@@ -13,8 +13,6 @@ Proyek ini merupakan lanjutan dari Tugas 1 dan Tugas 2 pada mata kuliah Temu Kem
 - `TUGAS3_NAWAF_433.ipynb` : notebook lengkap yang dapat dijalankan ulang
 - `web_app.py` dan `static/` : prototipe web **SciSeek** bergaya playful taktil (FastAPI + HTML/CSS/JS + animasi)
 - `app.py` : prototipe alternatif berbasis Streamlit
-- `LAPORAN_TUGAS3_TKI.pdf` : laporan lengkap Tugas 3 dalam format PDF
-- `PANDUAN_VIDEO_DEMO.md` : panduan alur perekaman video demonstrasi 5 sampai 7 menit
 
 ## Cara Menjalankan
 
