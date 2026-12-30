@@ -1,0 +1,3283 @@
+{
+  "Q1": {
+    "query": "sains dan teknologi indonesia",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D1",
+      "D3",
+      "D6",
+      "D7",
+      "D8"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 tentang lembaga dan topik sains serta teknologi di Indonesia",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D6",
+          "title": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Wakil_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 0.372009,
+          "is_relevant": true,
+          "snippet": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia, umumnya disingkat Wamendiktisaintek adalah pembantu Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia. Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi s..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.337572,
+          "is_relevant": true,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D3",
+          "title": "Sains dan teknologi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Indonesia",
+          "score": 0.299432,
+          "is_relevant": true,
+          "snippet": "Seperti banyak negara berkembang lainnya, Indonesia belum dianggap sebagai negara yang terkemuka di dunia dalam perkembangan sains dan teknologi. Namun, sepanjang sejarahnya, ada prestasi penting, dan kontribusi yang dibuat oleh Indonesia u..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D7",
+          "title": "Daftar Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 0.23005,
+          "is_relevant": true,
+          "snippet": "Menteri Pendidikan Tinggi, Sains, dan Teknologi (Mendiktisaintek) merupakan kepala Kementerian Pendidikan Tinggi, Sains, dan Teknologi. Sebelumnya posisi ini dikenal dengan nomenklatur Menteri Perguruan Tinggi dan Ilmu Pengetahuan dalam Kab..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D20",
+          "title": "Direktorat Jenderal Pendidikan Tinggi",
+          "url": "https://id.wikipedia.org/wiki/Direktorat_Jenderal_Pendidikan_Tinggi",
+          "score": 0.169072,
+          "is_relevant": false,
+          "snippet": "...ama Direktorat Jenderal Pendidikan Tinggi, Riset, dan Teknologi) adalah unsur pelaksana yang berada di bawah Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia. Direktorat Jenderal Pendidikan Tinggi dipimpin oleh Direktu..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D6",
+          "title": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Wakil_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 5.065087,
+          "is_relevant": true,
+          "snippet": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia, umumnya disingkat Wamendiktisaintek adalah pembantu Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia. Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi s..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D3",
+          "title": "Sains dan teknologi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Indonesia",
+          "score": 5.023508,
+          "is_relevant": true,
+          "snippet": "Seperti banyak negara berkembang lainnya, Indonesia belum dianggap sebagai negara yang terkemuka di dunia dalam perkembangan sains dan teknologi. Namun, sepanjang sejarahnya, ada prestasi penting, dan kontribusi yang dibuat oleh Indonesia u..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 4.924288,
+          "is_relevant": true,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D7",
+          "title": "Daftar Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 4.727156,
+          "is_relevant": true,
+          "snippet": "Menteri Pendidikan Tinggi, Sains, dan Teknologi (Mendiktisaintek) merupakan kepala Kementerian Pendidikan Tinggi, Sains, dan Teknologi. Sebelumnya posisi ini dikenal dengan nomenklatur Menteri Perguruan Tinggi dan Ilmu Pengetahuan dalam Kab..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 3.982157,
+          "is_relevant": false,
+          "snippet": "Olimpiade Sains Nasional (OSN), sempat diubah namanya menjadi Kompetisi Sains Nasional (KSN), merupakan ajang kompetisi tahunan dalam bidang sains bagi para siswa SD, SMP, dan SMA serta yang sederajat di seluruh Indonesia. Kompetisi ini dis..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D112",
+          "title": "Daftar penemuan dan penciptaan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_penemuan_dan_penciptaan_Indonesia",
+          "score": 0.749369,
+          "is_relevant": false,
+          "snippet": "Daftar penemuan dan penciptaan Indonesia ini memerinci kesenian dan teknik pribumi, kreasi budaya, penemuan ilmiah, produk-produk karya anak bangsa, dan sumbangsih rakyat di kepulauan Indonesia — baik negara kuno dan modern Indonesia. Sejak..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D3",
+          "title": "Sains dan teknologi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Indonesia",
+          "score": 0.722808,
+          "is_relevant": true,
+          "snippet": "Seperti banyak negara berkembang lainnya, Indonesia belum dianggap sebagai negara yang terkemuka di dunia dalam perkembangan sains dan teknologi. Namun, sepanjang sejarahnya, ada prestasi penting, dan kontribusi yang dibuat oleh Indonesia u..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.62737,
+          "is_relevant": true,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.599652,
+          "is_relevant": false,
+          "snippet": "Olimpiade Penelitian Siswa Indonesia atau biasa disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Pr..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.582313,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D3",
+          "title": "Sains dan teknologi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Indonesia",
+          "score": 0.032258,
+          "is_relevant": true,
+          "snippet": "Seperti banyak negara berkembang lainnya, Indonesia belum dianggap sebagai negara yang terkemuka di dunia dalam perkembangan sains dan teknologi. Namun, sepanjang sejarahnya, ada prestasi penting, dan kontribusi yang dibuat oleh Indonesia u...",
+          "bm25_rank": 2,
+          "bm25_score": 5.0235,
+          "semantic_rank": 2,
+          "semantic_score": 0.7228
+        },
+        {
+          "rank": 2,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.031746,
+          "is_relevant": true,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang...",
+          "bm25_rank": 3,
+          "bm25_score": 4.9243,
+          "semantic_rank": 3,
+          "semantic_score": 0.6274
+        },
+        {
+          "rank": 3,
+          "doc_id": "D6",
+          "title": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Wakil_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 0.030886,
+          "is_relevant": true,
+          "snippet": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia, umumnya disingkat Wamendiktisaintek adalah pembantu Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia. Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi s...",
+          "bm25_rank": 1,
+          "bm25_score": 5.0651,
+          "semantic_rank": 9,
+          "semantic_score": 0.5404
+        },
+        {
+          "rank": 4,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.028595,
+          "is_relevant": false,
+          "snippet": "...yang berada di Bangko, Merangin, provinsi Jambi, Indonesia. Saat ini dipimpin oleh Rektor Assoc. Prof. Dr. Mardalena, S.S., M.Pd.B.I., dengan terdapat 18 program studi dan 4 fakultas, yakni Fakultas Ekonomi dan Bisnis, Fakultas Hukum, Faku...",
+          "bm25_rank": 8,
+          "bm25_score": 3.6145,
+          "semantic_rank": 12,
+          "semantic_score": 0.5235
+        },
+        {
+          "rank": 5,
+          "doc_id": "D112",
+          "title": "Daftar penemuan dan penciptaan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_penemuan_dan_penciptaan_Indonesia",
+          "score": 0.028021,
+          "is_relevant": false,
+          "snippet": "Daftar penemuan dan penciptaan Indonesia ini memerinci kesenian dan teknik pribumi, kreasi budaya, penemuan ilmiah, produk-produk karya anak bangsa, dan sumbangsih rakyat di kepulauan Indonesia — baik negara kuno dan modern Indonesia. Sejak...",
+          "bm25_rank": 26,
+          "bm25_score": 2.5763,
+          "semantic_rank": 1,
+          "semantic_score": 0.7494
+        }
+      ]
+    }
+  },
+  "Q2": {
+    "query": "kampus teknologi bandung",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D2"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas Institut Teknologi Sains Bandung",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D2",
+          "title": "Institut Teknologi Sains Bandung",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sains_Bandung",
+          "score": 0.325269,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sains Bandung (Akronim: ITSB) adalah sebuah perguruan tinggi swasta yang dimiliki oleh Sinarmas Group. Kampus ITSB menempati area seluas 8 Ha, di Central Bussines Distric Kota Deltamas, Cikarang Pusat, Kabupaten Bekasi. P..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D49",
+          "title": "Bandung Techno Park",
+          "url": "https://id.wikipedia.org/wiki/Bandung_Techno_Park",
+          "score": 0.230072,
+          "is_relevant": false,
+          "snippet": "Bandung Techno Park (BTP) adalah taman teknologi yang berada di kawasan Bandung Technoplex, Jawa Barat. BTP berdiri pada 19 Januari 2010 atas kerja sama model quadruple helix antara Institut Teknologi Telkom (sekarang Universitas Telkom), K..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D31",
+          "title": "Universitas Pembangunan Nasional Veteran Yogyakarta",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Pembangunan_Nasional_Veteran_Yogyakarta",
+          "score": 0.139951,
+          "is_relevant": false,
+          "snippet": "...Istimewa Yogyakarta. Universitas ini memiliki dua kampus, dengan kampus utama berada di Condongcatur dan cabangnya berada di Babarsari di Caturtunggal."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D75",
+          "title": "Politeknik Negeri Malang",
+          "url": "https://id.wikipedia.org/wiki/Politeknik_Negeri_Malang",
+          "score": 0.135101,
+          "is_relevant": false,
+          "snippet": "...didikan Diploma Bidang Teknik, Fakultas Non Gelar Teknologi, Universitas Brawijaya dan pada tahun 2004 memperoleh status kemandirian menjadi Politeknik Negeri Malang. POLINEMA sendiri termasuk 6 Politeknik perintis di Indonesia. POLINEMA me..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.134613,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D2",
+          "title": "Institut Teknologi Sains Bandung",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sains_Bandung",
+          "score": 10.623238,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sains Bandung (Akronim: ITSB) adalah sebuah perguruan tinggi swasta yang dimiliki oleh Sinarmas Group. Kampus ITSB menempati area seluas 8 Ha, di Central Bussines Distric Kota Deltamas, Cikarang Pusat, Kabupaten Bekasi. P..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D49",
+          "title": "Bandung Techno Park",
+          "url": "https://id.wikipedia.org/wiki/Bandung_Techno_Park",
+          "score": 7.001304,
+          "is_relevant": false,
+          "snippet": "Bandung Techno Park (BTP) adalah taman teknologi yang berada di kawasan Bandung Technoplex, Jawa Barat. BTP berdiri pada 19 Januari 2010 atas kerja sama model quadruple helix antara Institut Teknologi Telkom (sekarang Universitas Telkom), K..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D75",
+          "title": "Politeknik Negeri Malang",
+          "url": "https://id.wikipedia.org/wiki/Politeknik_Negeri_Malang",
+          "score": 5.323107,
+          "is_relevant": false,
+          "snippet": "...didikan Diploma Bidang Teknik, Fakultas Non Gelar Teknologi, Universitas Brawijaya dan pada tahun 2004 memperoleh status kemandirian menjadi Politeknik Negeri Malang. POLINEMA sendiri termasuk 6 Politeknik perintis di Indonesia. POLINEMA me..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 5.190968,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D23",
+          "title": "Freddy P. Zen",
+          "url": "https://id.wikipedia.org/wiki/Freddy_P._Zen",
+          "score": 5.049296,
+          "is_relevant": false,
+          "snippet": "...ggi (theoretical high energy physics) di Institut Teknologi Bandung dan menjadi direktur di INDONESIA Center for Theoretical and Mathematical Physics Diarsipkan 2013-06-12 di Wayback Machine."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.652729,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D58",
+          "title": "Universitas Teknologi Tiongkok Selatan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Tiongkok_Selatan",
+          "score": 0.644697,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Tiongkok Selatan atau South China University of Technology (SCUT; Hanzi sederhana: 华南理工大学; Hanzi tradisional: 華南理工大學; Pinyin: Huánán Lǐgōng Dàxué, biasa disebut Huágōng, 华工) adalah universitas riset negeri utama di Tio..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 0.627846,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Pertahanan Nasional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagia..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D15",
+          "title": "Universitas Sains dan Teknologi Tiongkok",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Tiongkok",
+          "score": 0.622959,
+          "is_relevant": false,
+          "snippet": "Universitas Sains dan Teknologi Tiongkok (USTT) adalah universitas penelitian negeri di Hefei, Anhui, Tiongkok, berada di bawah manajemen langsung Akademi Ilmu Pengetahuan Tiongkok (AIPT). Universitas ini adalah anggota elit Liga 9 Universi..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.620091,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D2",
+          "title": "Institut Teknologi Sains Bandung",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sains_Bandung",
+          "score": 0.030886,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sains Bandung (Akronim: ITSB) adalah sebuah perguruan tinggi swasta yang dimiliki oleh Sinarmas Group. Kampus ITSB menempati area seluas 8 Ha, di Central Bussines Distric Kota Deltamas, Cikarang Pusat, Kabupaten Bekasi. P...",
+          "bm25_rank": 1,
+          "bm25_score": 10.6232,
+          "semantic_rank": 9,
+          "semantic_score": 0.5444
+        },
+        {
+          "rank": 2,
+          "doc_id": "D58",
+          "title": "Universitas Teknologi Tiongkok Selatan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Tiongkok_Selatan",
+          "score": 0.030415,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Tiongkok Selatan atau South China University of Technology (SCUT; Hanzi sederhana: 华南理工大学; Hanzi tradisional: 華南理工大學; Pinyin: Huánán Lǐgōng Dàxué, biasa disebut Huágōng, 华工) adalah universitas riset negeri utama di Tio...",
+          "bm25_rank": 10,
+          "bm25_score": 3.6002,
+          "semantic_rank": 2,
+          "semantic_score": 0.6447
+        },
+        {
+          "rank": 3,
+          "doc_id": "D49",
+          "title": "Bandung Techno Park",
+          "url": "https://id.wikipedia.org/wiki/Bandung_Techno_Park",
+          "score": 0.030018,
+          "is_relevant": false,
+          "snippet": "Bandung Techno Park (BTP) adalah taman teknologi yang berada di kawasan Bandung Technoplex, Jawa Barat. BTP berdiri pada 19 Januari 2010 atas kerja sama model quadruple helix antara Institut Teknologi Telkom (sekarang Universitas Telkom), K...",
+          "bm25_rank": 2,
+          "bm25_score": 7.0013,
+          "semantic_rank": 12,
+          "semantic_score": 0.4915
+        },
+        {
+          "rank": 4,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.029911,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa...",
+          "bm25_rank": 4,
+          "bm25_score": 5.191,
+          "semantic_rank": 10,
+          "semantic_score": 0.5118
+        },
+        {
+          "rank": 5,
+          "doc_id": "D15",
+          "title": "Universitas Sains dan Teknologi Tiongkok",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Tiongkok",
+          "score": 0.029324,
+          "is_relevant": false,
+          "snippet": "Universitas Sains dan Teknologi Tiongkok (USTT) adalah universitas penelitian negeri di Hefei, Anhui, Tiongkok, berada di bawah manajemen langsung Akademi Ilmu Pengetahuan Tiongkok (AIPT). Universitas ini adalah anggota elit Liga 9 Universi...",
+          "bm25_rank": 13,
+          "bm25_score": 3.3076,
+          "semantic_rank": 4,
+          "semantic_score": 0.623
+        }
+      ]
+    }
+  },
+  "Q3": {
+    "query": "institut teknologi sumatera lampung",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D5"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas Institut Teknologi Sumatera di Lampung",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.423669,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.259357,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D128",
+          "title": "Kabupaten Lampung Timur",
+          "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Timur",
+          "score": 0.197636,
+          "is_relevant": false,
+          "snippet": "Lampung Timur adalah kabupaten di Provinsi Lampung, Indonesia. Ibu kotanya adalah Kecamatan Sukadana. Kabupaten Lampung Timur memiliki total luas wilayah 5.325,03 km² dan jumlah penduduk sebanyak 1.101.977 jiwa (2021). Kabupaten ini memilik..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D129",
+          "title": "Kabupaten Lampung Utara",
+          "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Utara",
+          "score": 0.189901,
+          "is_relevant": false,
+          "snippet": "Kabupaten Lampung Utara adalah kabupaten di Provinsi Lampung, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Kotabumi. Jumlah penduduk kabupaten Lampung Utara pada pertengahan tahun 2024 sebanyak 672.594 jiwa, dengan kepadatan 234..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D127",
+          "title": "Kabupaten Lampung Selatan",
+          "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Selatan",
+          "score": 0.14324,
+          "is_relevant": false,
+          "snippet": "Kabupaten Lampung Selatan adalah kabupaten di Provinsi Lampung, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Kalianda. Kabupaten ini memiliki luas wilayah 2.109,74 km² dan penduduk sebanyak 1.124.683 jiwa (2024), dengan kepadatan..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 16.283952,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 8.344056,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D78",
+          "title": "SMA Unggul Del",
+          "url": "https://id.wikipedia.org/wiki/SMA_Unggul_Del",
+          "score": 6.933584,
+          "is_relevant": false,
+          "snippet": "...nengah Atas swasta yang berada di Kabupaten Toba, Sumatera Utara. Sekolah ini didirikan pada tahun 2012 di bawah naungan Yayasan Del, binaan Luhut Binsar Pandjaitan. Siswa-siswi SMA Unggul Del berasal dari berbagai daerah, termasuk Toba Sam..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D128",
+          "title": "Kabupaten Lampung Timur",
+          "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Timur",
+          "score": 6.089222,
+          "is_relevant": false,
+          "snippet": "Lampung Timur adalah kabupaten di Provinsi Lampung, Indonesia. Ibu kotanya adalah Kecamatan Sukadana. Kabupaten Lampung Timur memiliki total luas wilayah 5.325,03 km² dan jumlah penduduk sebanyak 1.101.977 jiwa (2021). Kabupaten ini memilik..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D129",
+          "title": "Kabupaten Lampung Utara",
+          "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Utara",
+          "score": 6.049315,
+          "is_relevant": false,
+          "snippet": "Kabupaten Lampung Utara adalah kabupaten di Provinsi Lampung, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Kotabumi. Jumlah penduduk kabupaten Lampung Utara pada pertengahan tahun 2024 sebanyak 672.594 jiwa, dengan kepadatan 234..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.678747,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.653315,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.633568,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D95",
+          "title": "Akademi Kebidanan Betang Asi Raya",
+          "url": "https://id.wikipedia.org/wiki/Akademi_Kebidanan_Betang_Asi_Raya",
+          "score": 0.612409,
+          "is_relevant": false,
+          "snippet": "Akademi Kebidanan Betang Asi Raya atau yang disingkat AKBID BETARA adalah sebuah Perguruan Tinggi Swasta yang berlokasi di Palangka Raya, Kalimantan Tengah, Indonesia, yang berdiri pada 3 Oktober 2006. Saat ini Akademi Kebidanan Betang Asi..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D55",
+          "title": "AVO Innovation & Technology",
+          "url": "https://id.wikipedia.org/wiki/AVO_Innovation_%26_Technology",
+          "score": 0.59125,
+          "is_relevant": false,
+          "snippet": "PT AVO Innovation Technology adalah sebuah perusahaan yang bergerak dalam industri kecantikan asli Indonesia. Berdiri sejak 10 Oktober 2014 di Yogyakarta. PT AVO Innovation Technology didirikan oleh Anugrah Pakerti. Salah satu pengusaha mud..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.032522,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom...",
+          "bm25_rank": 2,
+          "bm25_score": 8.3441,
+          "semantic_rank": 1,
+          "semantic_score": 0.6787
+        },
+        {
+          "rank": 2,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.032522,
+          "is_relevant": true,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa...",
+          "bm25_rank": 1,
+          "bm25_score": 16.284,
+          "semantic_rank": 2,
+          "semantic_score": 0.6533
+        },
+        {
+          "rank": 3,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.029762,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud...",
+          "bm25_rank": 12,
+          "bm25_score": 4.6543,
+          "semantic_rank": 3,
+          "semantic_score": 0.6336
+        },
+        {
+          "rank": 4,
+          "doc_id": "D61",
+          "title": "Universitas Teknologi Brunei",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Brunei",
+          "score": 0.02879,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Brunei (Singkatan: UTB; bahasa Inggris: Brunei Technological University; bahasa Melayu: Universiti Teknologi Brunei Jawi: يونيبرسيتي تيكنولوݢي بروني), sebelumnya dikenal dengan nama Institut Teknologi Brunei (ITB) adal...",
+          "bm25_rank": 11,
+          "bm25_score": 4.7311,
+          "semantic_rank": 8,
+          "semantic_score": 0.5823
+        },
+        {
+          "rank": 5,
+          "doc_id": "D49",
+          "title": "Bandung Techno Park",
+          "url": "https://id.wikipedia.org/wiki/Bandung_Techno_Park",
+          "score": 0.027212,
+          "is_relevant": false,
+          "snippet": "Bandung Techno Park (BTP) adalah taman teknologi yang berada di kawasan Bandung Technoplex, Jawa Barat. BTP berdiri pada 19 Januari 2010 atas kerja sama model quadruple helix antara Institut Teknologi Telkom (sekarang Universitas Telkom), K...",
+          "bm25_rank": 13,
+          "bm25_score": 4.3464,
+          "semantic_rank": 14,
+          "semantic_score": 0.5653
+        }
+      ]
+    }
+  },
+  "Q4": {
+    "query": "olimpiade sains nasional",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D13"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas ajang Olimpiade Sains Nasional",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 0.242041,
+          "is_relevant": true,
+          "snippet": "Olimpiade Sains Nasional (OSN), sempat diubah namanya menjadi Kompetisi Sains Nasional (KSN), merupakan ajang kompetisi tahunan dalam bidang sains bagi para siswa SD, SMP, dan SMA serta yang sederajat di seluruh Indonesia. Kompetisi ini dis..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.192734,
+          "is_relevant": false,
+          "snippet": "Olimpiade Penelitian Siswa Indonesia atau biasa disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Pr..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D6",
+          "title": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Wakil_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 0.096145,
+          "is_relevant": false,
+          "snippet": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia, umumnya disingkat Wamendiktisaintek adalah pembantu Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia. Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi s..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.091281,
+          "is_relevant": false,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D32",
+          "title": "Lembaga Penerbangan dan Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Lembaga_Penerbangan_dan_Antariksa_Nasional",
+          "score": 0.087403,
+          "is_relevant": false,
+          "snippet": "Lembaga Penerbangan dan Antariksa Nasional (disingkat LAPAN) adalah bekas lembaga pemerintah nonkementerian (LPNK) di Indonesia yang melaksanakan tugas pemerintahan di bidang penelitian dan pengembangan kedirgantaraan dan pemanfaatannya ser..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 10.446487,
+          "is_relevant": true,
+          "snippet": "Olimpiade Sains Nasional (OSN), sempat diubah namanya menjadi Kompetisi Sains Nasional (KSN), merupakan ajang kompetisi tahunan dalam bidang sains bagi para siswa SD, SMP, dan SMA serta yang sederajat di seluruh Indonesia. Kompetisi ini dis..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 7.773789,
+          "is_relevant": false,
+          "snippet": "Olimpiade Penelitian Siswa Indonesia atau biasa disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Pr..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 3.935725,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Pertahanan Nasional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagia..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D24",
+          "title": "Zhang Qingwei",
+          "url": "https://id.wikipedia.org/wiki/Zhang_Qingwei",
+          "score": 3.909604,
+          "is_relevant": false,
+          "snippet": "...g, mantan Gubernur Hebei, dan mantan ketua Komisi Sains, Teknologi dan Industri Pertahanan Nasional. Sebelum berkarier dalam pemerintahan, ia menjadi presiden Perusahaan Sains dan Teknologi Kedirgantaraan Tiongkok dan ketua Comac, sebuah pe..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 3.820395,
+          "is_relevant": false,
+          "snippet": "Institut Nasional untuk Penelitian Luar Angkasa (bahasa Portugis: Instituto Nacional de Pesquisas Espaciais) atau disingkat dengan INPE, adalah lembaga penelitian yang merupakan salah satu unit dari Kementerian Sains, Teknologi, dan Inovasi..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 0.670536,
+          "is_relevant": true,
+          "snippet": "Olimpiade Sains Nasional (OSN), sempat diubah namanya menjadi Kompetisi Sains Nasional (KSN), merupakan ajang kompetisi tahunan dalam bidang sains bagi para siswa SD, SMP, dan SMA serta yang sederajat di seluruh Indonesia. Kompetisi ini dis..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.575031,
+          "is_relevant": false,
+          "snippet": "Olimpiade Penelitian Siswa Indonesia atau biasa disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Pr..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.405866,
+          "is_relevant": false,
+          "snippet": "Sains dan teknologi di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D34",
+          "title": "Ruangguru Clash of Champions (musim 1)",
+          "url": "https://id.wikipedia.org/wiki/Ruangguru_Clash_of_Champions_(musim_1)",
+          "score": 0.396216,
+          "is_relevant": false,
+          "snippet": "...im ini setelah mengalahkan perwakilan Universitas Nasional Singapura Axel Giovanni Hartanto di episode final."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D39",
+          "title": "NEMO Science Museum",
+          "url": "https://id.wikipedia.org/wiki/NEMO_Science_Museum",
+          "score": 0.390073,
+          "is_relevant": false,
+          "snippet": "Museum Sains NEMO (dari bahasa Latin: Nemo, har. 'Tidak ada') adalah pusat sains yang berlokasi di Amsterdam, Belanda. Museum ini terletak di kawasan Oosterdokseiland, di distrik Amsterdam-Centrum, di antara Oosterdokseiland dan Kattenburg...."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Olimpiade Sains Nasional (OSN), sempat diubah namanya menjadi Kompetisi Sains Nasional (KSN), merupakan ajang kompetisi tahunan dalam bidang sains bagi para siswa SD, SMP, dan SMA serta yang sederajat di seluruh Indonesia. Kompetisi ini dis...",
+          "bm25_rank": 1,
+          "bm25_score": 10.4465,
+          "semantic_rank": 1,
+          "semantic_score": 0.6705
+        },
+        {
+          "rank": 2,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.032258,
+          "is_relevant": false,
+          "snippet": "Olimpiade Penelitian Siswa Indonesia atau biasa disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Pr...",
+          "bm25_rank": 2,
+          "bm25_score": 7.7738,
+          "semantic_rank": 2,
+          "semantic_score": 0.575
+        },
+        {
+          "rank": 3,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.031025,
+          "is_relevant": false,
+          "snippet": "Sains dan teknologi di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina...",
+          "bm25_rank": 6,
+          "bm25_score": 3.5033,
+          "semantic_rank": 3,
+          "semantic_score": 0.4059
+        },
+        {
+          "rank": 4,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 0.02967,
+          "is_relevant": false,
+          "snippet": "Institut Nasional untuk Penelitian Luar Angkasa (bahasa Portugis: Instituto Nacional de Pesquisas Espaciais) atau disingkat dengan INPE, adalah lembaga penelitian yang merupakan salah satu unit dari Kementerian Sains, Teknologi, dan Inovasi...",
+          "bm25_rank": 5,
+          "bm25_score": 3.8204,
+          "semantic_rank": 10,
+          "semantic_score": 0.3548
+        },
+        {
+          "rank": 5,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.028405,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud...",
+          "bm25_rank": 8,
+          "bm25_score": 2.945,
+          "semantic_rank": 13,
+          "semantic_score": 0.3395
+        }
+      ]
+    }
+  },
+  "Q5": {
+    "query": "universitas sains dan teknologi wuhan",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D12"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas Universitas Sains dan Teknologi Wuhan",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D12",
+          "title": "Universitas Sains dan Teknologi Wuhan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Wuhan",
+          "score": 0.376346,
+          "is_relevant": true,
+          "snippet": "Universitas Sains dan Teknologi Wuhan (USTW) adalah universitas penelitian negeri komprehensif yang berlokasi di Wuhan, ibu kota Provinsi Hubei, Tiongkok. USTW merupakan universitas negeri utama yang didirikan dan dikelola oleh Provinsi Hub..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D6",
+          "title": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Wakil_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 0.144991,
+          "is_relevant": false,
+          "snippet": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia, umumnya disingkat Wamendiktisaintek adalah pembantu Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia. Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi s..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.138209,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.137656,
+          "is_relevant": false,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.116961,
+          "is_relevant": false,
+          "snippet": "Universitas Merangin (disingkat UNIMER) adalah perguruan tinggi swasta yang berada di Bangko, Merangin, provinsi Jambi, Indonesia. Saat ini dipimpin oleh Rektor Assoc. Prof. Dr. Mardalena, S.S., M.Pd.B.I., dengan terdapat 18 program studi d..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D12",
+          "title": "Universitas Sains dan Teknologi Wuhan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Wuhan",
+          "score": 13.84187,
+          "is_relevant": true,
+          "snippet": "Universitas Sains dan Teknologi Wuhan (USTW) adalah universitas penelitian negeri komprehensif yang berlokasi di Wuhan, ibu kota Provinsi Hubei, Tiongkok. USTW merupakan universitas negeri utama yang didirikan dan dikelola oleh Provinsi Hub..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D15",
+          "title": "Universitas Sains dan Teknologi Tiongkok",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Tiongkok",
+          "score": 6.22949,
+          "is_relevant": false,
+          "snippet": "Universitas Sains dan Teknologi Tiongkok (USTT) adalah universitas penelitian negeri di Hefei, Anhui, Tiongkok, berada di bawah manajemen langsung Akademi Ilmu Pengetahuan Tiongkok (AIPT). Universitas ini adalah anggota elit Liga 9 Universi..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 5.785851,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 5.524495,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Pertahanan Nasional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagia..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 5.458388,
+          "is_relevant": false,
+          "snippet": "Sains dan teknologi di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.665633,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.657384,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D58",
+          "title": "Universitas Teknologi Tiongkok Selatan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Tiongkok_Selatan",
+          "score": 0.611887,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Tiongkok Selatan atau South China University of Technology (SCUT; Hanzi sederhana: 华南理工大学; Hanzi tradisional: 華南理工大學; Pinyin: Huánán Lǐgōng Dàxué, biasa disebut Huágōng, 华工) adalah universitas riset negeri utama di Tio..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D15",
+          "title": "Universitas Sains dan Teknologi Tiongkok",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Tiongkok",
+          "score": 0.608828,
+          "is_relevant": false,
+          "snippet": "Universitas Sains dan Teknologi Tiongkok (USTT) adalah universitas penelitian negeri di Hefei, Anhui, Tiongkok, berada di bawah manajemen langsung Akademi Ilmu Pengetahuan Tiongkok (AIPT). Universitas ini adalah anggota elit Liga 9 Universi..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.604065,
+          "is_relevant": false,
+          "snippet": "Universitas Merangin (disingkat UNIMER) adalah perguruan tinggi swasta yang berada di Bangko, Merangin, provinsi Jambi, Indonesia. Saat ini dipimpin oleh Rektor Assoc. Prof. Dr. Mardalena, S.S., M.Pd.B.I., dengan terdapat 18 program studi d..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.032002,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom...",
+          "bm25_rank": 3,
+          "bm25_score": 5.7859,
+          "semantic_rank": 2,
+          "semantic_score": 0.6574
+        },
+        {
+          "rank": 2,
+          "doc_id": "D15",
+          "title": "Universitas Sains dan Teknologi Tiongkok",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Tiongkok",
+          "score": 0.031754,
+          "is_relevant": false,
+          "snippet": "Universitas Sains dan Teknologi Tiongkok (USTT) adalah universitas penelitian negeri di Hefei, Anhui, Tiongkok, berada di bawah manajemen langsung Akademi Ilmu Pengetahuan Tiongkok (AIPT). Universitas ini adalah anggota elit Liga 9 Universi...",
+          "bm25_rank": 2,
+          "bm25_score": 6.2295,
+          "semantic_rank": 4,
+          "semantic_score": 0.6088
+        },
+        {
+          "rank": 3,
+          "doc_id": "D12",
+          "title": "Universitas Sains dan Teknologi Wuhan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Sains_dan_Teknologi_Wuhan",
+          "score": 0.031099,
+          "is_relevant": true,
+          "snippet": "Universitas Sains dan Teknologi Wuhan (USTW) adalah universitas penelitian negeri komprehensif yang berlokasi di Wuhan, ibu kota Provinsi Hubei, Tiongkok. USTW merupakan universitas negeri utama yang didirikan dan dikelola oleh Provinsi Hub...",
+          "bm25_rank": 1,
+          "bm25_score": 13.8419,
+          "semantic_rank": 8,
+          "semantic_score": 0.5431
+        },
+        {
+          "rank": 4,
+          "doc_id": "D58",
+          "title": "Universitas Teknologi Tiongkok Selatan",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Tiongkok_Selatan",
+          "score": 0.030798,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Tiongkok Selatan atau South China University of Technology (SCUT; Hanzi sederhana: 华南理工大学; Hanzi tradisional: 華南理工大學; Pinyin: Huánán Lǐgōng Dàxué, biasa disebut Huágōng, 华工) adalah universitas riset negeri utama di Tio...",
+          "bm25_rank": 7,
+          "bm25_score": 5.2183,
+          "semantic_rank": 3,
+          "semantic_score": 0.6119
+        },
+        {
+          "rank": 5,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.030536,
+          "is_relevant": false,
+          "snippet": "Universitas Merangin (disingkat UNIMER) adalah perguruan tinggi swasta yang berada di Bangko, Merangin, provinsi Jambi, Indonesia. Saat ini dipimpin oleh Rektor Assoc. Prof. Dr. Mardalena, S.S., M.Pd.B.I., dengan terdapat 18 program studi d...",
+          "bm25_rank": 6,
+          "bm25_score": 5.3726,
+          "semantic_rank": 5,
+          "semantic_score": 0.6041
+        }
+      ]
+    }
+  },
+  "Q6": {
+    "query": "teknologi olahraga",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D10"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas penerapan teknologi dalam olahraga",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D10",
+          "title": "Teknologi olahraga",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_olahraga",
+          "score": 0.317549,
+          "is_relevant": true,
+          "snippet": "Teknologi olahraga adalah studi dan penggunaan teknologi presisi modern dalam olahraga. Teknologi olahraga digunakan untuk membawa olahraga ke tingkat berikutnya dengan bantuan ilmu pengetahuan modern. Teknologi olahraga juga dapat diartika..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D113",
+          "title": "Daftar permainan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_permainan_Indonesia",
+          "score": 0.125274,
+          "is_relevant": false,
+          "snippet": "...ijumpai. Namun, sebelum itu, jenis permainan atau olahraga yang berlaku umum di semua wilayah Indonesia akan ditampilkan. Indonesia adalah negara yang memiliki banyak pulau yang berjajar dari ujung timur hingga ke barat. Pulau-pulau yang te..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D6",
+          "title": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Wakil_Menteri_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Indonesia",
+          "score": 0.072559,
+          "is_relevant": false,
+          "snippet": "Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia, umumnya disingkat Wamendiktisaintek adalah pembantu Menteri Pendidikan Tinggi, Sains, dan Teknologi Indonesia. Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi s..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.068889,
+          "is_relevant": false,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D3",
+          "title": "Sains dan teknologi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Indonesia",
+          "score": 0.060244,
+          "is_relevant": false,
+          "snippet": "...g terkemuka di dunia dalam perkembangan sains dan teknologi. Namun, sepanjang sejarahnya, ada prestasi penting, dan kontribusi yang dibuat oleh Indonesia untuk sains, dan teknologi. Saat ini, Kementerian Penelitian dan Teknologi adalah bada..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D10",
+          "title": "Teknologi olahraga",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_olahraga",
+          "score": 9.701677,
+          "is_relevant": true,
+          "snippet": "Teknologi olahraga adalah studi dan penggunaan teknologi presisi modern dalam olahraga. Teknologi olahraga digunakan untuk membawa olahraga ke tingkat berikutnya dengan bantuan ilmu pengetahuan modern. Teknologi olahraga juga dapat diartika..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D113",
+          "title": "Daftar permainan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_permainan_Indonesia",
+          "score": 4.586834,
+          "is_relevant": false,
+          "snippet": "...ijumpai. Namun, sebelum itu, jenis permainan atau olahraga yang berlaku umum di semua wilayah Indonesia akan ditampilkan. Indonesia adalah negara yang memiliki banyak pulau yang berjajar dari ujung timur hingga ke barat. Pulau-pulau yang te..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D4",
+          "title": "Teknologi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi",
+          "score": 1.586153,
+          "is_relevant": false,
+          "snippet": "Teknologi adalah penerapan pengetahuan konseptual untuk mencapai tujuan praktis, terutama dengan cara yang dapat direproduksi. Kata teknologi juga dapat bermakna produk yang dihasilkan dari usaha tersebut, mencakup baik alat yang berwujud s..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 1.55455,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D49",
+          "title": "Bandung Techno Park",
+          "url": "https://id.wikipedia.org/wiki/Bandung_Techno_Park",
+          "score": 1.547655,
+          "is_relevant": false,
+          "snippet": "Bandung Techno Park (BTP) adalah taman teknologi yang berada di kawasan Bandung Technoplex, Jawa Barat. BTP berdiri pada 19 Januari 2010 atas kerja sama model quadruple helix antara Institut Teknologi Telkom (sekarang Universitas Telkom), K..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D10",
+          "title": "Teknologi olahraga",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_olahraga",
+          "score": 0.764282,
+          "is_relevant": true,
+          "snippet": "Teknologi olahraga adalah studi dan penggunaan teknologi presisi modern dalam olahraga. Teknologi olahraga digunakan untuk membawa olahraga ke tingkat berikutnya dengan bantuan ilmu pengetahuan modern. Teknologi olahraga juga dapat diartika..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D4",
+          "title": "Teknologi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi",
+          "score": 0.388569,
+          "is_relevant": false,
+          "snippet": "Teknologi adalah penerapan pengetahuan konseptual untuk mencapai tujuan praktis, terutama dengan cara yang dapat direproduksi. Kata teknologi juga dapat bermakna produk yang dihasilkan dari usaha tersebut, mencakup baik alat yang berwujud s..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.379249,
+          "is_relevant": false,
+          "snippet": "Olimpiade Penelitian Siswa Indonesia atau biasa disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Pr..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 0.373201,
+          "is_relevant": false,
+          "snippet": "...eserta didik untuk menguasai ilmu pengetahuan dan teknologi, kompetisi ini juga merupakan bagian penting dalam pemerataan prestasi dan memaksimalkan potensi peserta didik bertalenta dan berkarakter dari seluruh pelosok Negara Kesatuan Repub..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 0.367913,
+          "is_relevant": false,
+          "snippet": "Teknologi pangan adalah aplikasi ilmu pangan ke dalam sistem seleksi, pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D10",
+          "title": "Teknologi olahraga",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_olahraga",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Teknologi olahraga adalah studi dan penggunaan teknologi presisi modern dalam olahraga. Teknologi olahraga digunakan untuk membawa olahraga ke tingkat berikutnya dengan bantuan ilmu pengetahuan modern. Teknologi olahraga juga dapat diartika...",
+          "bm25_rank": 1,
+          "bm25_score": 9.7017,
+          "semantic_rank": 1,
+          "semantic_score": 0.7643
+        },
+        {
+          "rank": 2,
+          "doc_id": "D4",
+          "title": "Teknologi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi",
+          "score": 0.032002,
+          "is_relevant": false,
+          "snippet": "Teknologi adalah penerapan pengetahuan konseptual untuk mencapai tujuan praktis, terutama dengan cara yang dapat direproduksi. Kata teknologi juga dapat bermakna produk yang dihasilkan dari usaha tersebut, mencakup baik alat yang berwujud s...",
+          "bm25_rank": 3,
+          "bm25_score": 1.5862,
+          "semantic_rank": 2,
+          "semantic_score": 0.3886
+        },
+        {
+          "rank": 3,
+          "doc_id": "D140",
+          "title": "Teknologi informasi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_informasi",
+          "score": 0.029418,
+          "is_relevant": false,
+          "snippet": "Teknologi Informasi (TI), atau dalam bahasa Inggris dikenal sebagai Information technology (IT) adalah istilah umum untuk teknologi apa pun yang membantu manusia dalam membuat, mengubah, menyimpan, mengomunikasikan dan/atau menyebarkan info...",
+          "bm25_rank": 9,
+          "bm25_score": 1.5385,
+          "semantic_rank": 7,
+          "semantic_score": 0.3588
+        },
+        {
+          "rank": 4,
+          "doc_id": "D113",
+          "title": "Daftar permainan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_permainan_Indonesia",
+          "score": 0.028787,
+          "is_relevant": false,
+          "snippet": "...ijumpai. Namun, sebelum itu, jenis permainan atau olahraga yang berlaku umum di semua wilayah Indonesia akan ditampilkan. Indonesia adalah negara yang memiliki banyak pulau yang berjajar dari ujung timur hingga ke barat. Pulau-pulau yang te...",
+          "bm25_rank": 2,
+          "bm25_score": 4.5868,
+          "semantic_rank": 19,
+          "semantic_score": 0.269
+        },
+        {
+          "rank": 5,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 0.028718,
+          "is_relevant": false,
+          "snippet": "Teknologi pangan adalah aplikasi ilmu pangan ke dalam sistem seleksi, pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang...",
+          "bm25_rank": 15,
+          "bm25_score": 1.4047,
+          "semantic_rank": 5,
+          "semantic_score": 0.3679
+        }
+      ]
+    }
+  },
+  "Q7": {
+    "query": "sejarah ilmu pengetahuan",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D11"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas sejarah perkembangan ilmu",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D11",
+          "title": "Sejarah ilmu",
+          "url": "https://id.wikipedia.org/wiki/Sejarah_ilmu",
+          "score": 0.238476,
+          "is_relevant": true,
+          "snippet": "Sejarah ilmu adalah kajian tentang sejarah perkembangan ilmu dan pengetahuan ilmiah, termasuk ilmu alam dan ilmu sosial. (sejarah seni dan humaniora disebut sebagai sejarah filologi) Dari abad ke-18 sampai akhir abad ke-20, sejarah sains, k..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.20723,
+          "is_relevant": false,
+          "snippet": "...di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina, Akademi Ilmu Peng..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 0.17685,
+          "is_relevant": false,
+          "snippet": "Teknologi pangan adalah aplikasi ilmu pangan ke dalam sistem seleksi, pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 0.129438,
+          "is_relevant": false,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.106213,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D11",
+          "title": "Sejarah ilmu",
+          "url": "https://id.wikipedia.org/wiki/Sejarah_ilmu",
+          "score": 9.662834,
+          "is_relevant": true,
+          "snippet": "Sejarah ilmu adalah kajian tentang sejarah perkembangan ilmu dan pengetahuan ilmiah, termasuk ilmu alam dan ilmu sosial. (sejarah seni dan humaniora disebut sebagai sejarah filologi) Dari abad ke-18 sampai akhir abad ke-20, sejarah sains, k..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 8.180168,
+          "is_relevant": false,
+          "snippet": "...di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina, Akademi Ilmu Peng..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 8.135932,
+          "is_relevant": false,
+          "snippet": "Teknologi pangan adalah aplikasi ilmu pangan ke dalam sistem seleksi, pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D82",
+          "title": "Universitas Negeri Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Negeri_Surabaya",
+          "score": 4.532902,
+          "is_relevant": false,
+          "snippet": "...onomika dan Bisnis (FEB), Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), serta Fakultas Ilmu Sosial Politik (FISIPOL), Fakultas Vokasi (FV), Fakultas Hukum (FH). Sementara 5 fakultas berada di kompleks Kampus Utama Lidah Wetan: Faku..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D112",
+          "title": "Daftar penemuan dan penciptaan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_penemuan_dan_penciptaan_Indonesia",
+          "score": 4.372096,
+          "is_relevant": false,
+          "snippet": "...zaman kuno, pribumi Indonesia telah mengumpulkan pengetahuan dan mengembangkann teknologi yang berasal dari kebutuhan; dari pengetahuan navigasi kelautan, teknologi pembuatan kapal, teknik tekstil, pengolahan makanan, hingga pembangungan r..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D11",
+          "title": "Sejarah ilmu",
+          "url": "https://id.wikipedia.org/wiki/Sejarah_ilmu",
+          "score": 0.739587,
+          "is_relevant": true,
+          "snippet": "Sejarah ilmu adalah kajian tentang sejarah perkembangan ilmu dan pengetahuan ilmiah, termasuk ilmu alam dan ilmu sosial. (sejarah seni dan humaniora disebut sebagai sejarah filologi) Dari abad ke-18 sampai akhir abad ke-20, sejarah sains, k..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.529169,
+          "is_relevant": false,
+          "snippet": "...di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina, Akademi Ilmu Peng..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D63",
+          "title": "Cat's Cradle",
+          "url": "https://id.wikipedia.org/wiki/Cat%27s_Cradle",
+          "score": 0.512167,
+          "is_relevant": false,
+          "snippet": "Buaian Kucing adalah novel keempat karya penulis Amerika Kurt Vonnegut, yang pertama kali terbit pada 1963. Buku ini menyoroti masalah sains, teknologi dan agama, memplesetkan perlombaan senjata dan beberapa target lain sepanjang perjalanan..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D81",
+          "title": "Leonard Kleinrock",
+          "url": "https://id.wikipedia.org/wiki/Leonard_Kleinrock",
+          "score": 0.447306,
+          "is_relevant": false,
+          "snippet": "...(lahir 13 Juni 1934) adalah seorang insinyur dan ilmuwan Amerika Serikat yang disebut sebagai Bapak Internet. Seorang profesor ilmu komputer di UCLA Henry Samueli Sekolah Teknik dan Sains, ia membuat kontribusi penting beberapa bidang jari..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 0.444386,
+          "is_relevant": false,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D11",
+          "title": "Sejarah ilmu",
+          "url": "https://id.wikipedia.org/wiki/Sejarah_ilmu",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Sejarah ilmu adalah kajian tentang sejarah perkembangan ilmu dan pengetahuan ilmiah, termasuk ilmu alam dan ilmu sosial. (sejarah seni dan humaniora disebut sebagai sejarah filologi) Dari abad ke-18 sampai akhir abad ke-20, sejarah sains, k...",
+          "bm25_rank": 1,
+          "bm25_score": 9.6628,
+          "semantic_rank": 1,
+          "semantic_score": 0.7396
+        },
+        {
+          "rank": 2,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.032258,
+          "is_relevant": false,
+          "snippet": "...di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina, Akademi Ilmu Peng...",
+          "bm25_rank": 2,
+          "bm25_score": 8.1802,
+          "semantic_rank": 2,
+          "semantic_score": 0.5292
+        },
+        {
+          "rank": 3,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 0.029469,
+          "is_relevant": false,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst...",
+          "bm25_rank": 11,
+          "bm25_score": 3.2187,
+          "semantic_rank": 5,
+          "semantic_score": 0.4444
+        },
+        {
+          "rank": 4,
+          "doc_id": "D112",
+          "title": "Daftar penemuan dan penciptaan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_penemuan_dan_penciptaan_Indonesia",
+          "score": 0.029274,
+          "is_relevant": false,
+          "snippet": "...zaman kuno, pribumi Indonesia telah mengumpulkan pengetahuan dan mengembangkann teknologi yang berasal dari kebutuhan; dari pengetahuan navigasi kelautan, teknologi pembuatan kapal, teknik tekstil, pengolahan makanan, hingga pembangungan r...",
+          "bm25_rank": 5,
+          "bm25_score": 4.3721,
+          "semantic_rank": 12,
+          "semantic_score": 0.405
+        },
+        {
+          "rank": 5,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.028814,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom...",
+          "bm25_rank": 12,
+          "bm25_score": 2.9981,
+          "semantic_rank": 7,
+          "semantic_score": 0.438
+        }
+      ]
+    }
+  },
+  "Q8": {
+    "query": "teknologi informasi universitas sumatera utara",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D26"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas Fakultas Ilmu Komputer dan TI USU",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.560834,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.179105,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D78",
+          "title": "SMA Unggul Del",
+          "url": "https://id.wikipedia.org/wiki/SMA_Unggul_Del",
+          "score": 0.153752,
+          "is_relevant": false,
+          "snippet": "...nengah Atas swasta yang berada di Kabupaten Toba, Sumatera Utara. Sekolah ini didirikan pada tahun 2012 di bawah naungan Yayasan Del, binaan Luhut Binsar Pandjaitan. Siswa-siswi SMA Unggul Del berasal dari berbagai daerah, termasuk Toba Sam..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D129",
+          "title": "Kabupaten Lampung Utara",
+          "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Utara",
+          "score": 0.128943,
+          "is_relevant": false,
+          "snippet": "Kabupaten Lampung Utara adalah kabupaten di Provinsi Lampung, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Kotabumi. Jumlah penduduk kabupaten Lampung Utara pada pertengahan tahun 2024 sebanyak 672.594 jiwa, dengan kepadatan 234..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D140",
+          "title": "Teknologi informasi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_informasi",
+          "score": 0.127267,
+          "is_relevant": false,
+          "snippet": "Teknologi Informasi (TI), atau dalam bahasa Inggris dikenal sebagai Information technology (IT) adalah istilah umum untuk teknologi apa pun yang membantu manusia dalam membuat, mengubah, menyimpan, mengomunikasikan dan/atau menyebarkan info..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 20.581168,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D78",
+          "title": "SMA Unggul Del",
+          "url": "https://id.wikipedia.org/wiki/SMA_Unggul_Del",
+          "score": 8.452661,
+          "is_relevant": false,
+          "snippet": "...nengah Atas swasta yang berada di Kabupaten Toba, Sumatera Utara. Sekolah ini didirikan pada tahun 2012 di bawah naungan Yayasan Del, binaan Luhut Binsar Pandjaitan. Siswa-siswi SMA Unggul Del berasal dari berbagai daerah, termasuk Toba Sam..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 7.247002,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 6.572072,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Pertahanan Nasional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagia..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D140",
+          "title": "Teknologi informasi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_informasi",
+          "score": 5.911608,
+          "is_relevant": false,
+          "snippet": "Teknologi Informasi (TI), atau dalam bahasa Inggris dikenal sebagai Information technology (IT) adalah istilah umum untuk teknologi apa pun yang membantu manusia dalam membuat, mengubah, menyimpan, mengomunikasikan dan/atau menyebarkan info..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.763821,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.629779,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D79",
+          "title": "School on Internet Asia",
+          "url": "https://id.wikipedia.org/wiki/School_on_Internet_Asia",
+          "score": 0.622459,
+          "is_relevant": false,
+          "snippet": "...tuk menyebarkan, dan lebih layak untuk dipakai di universitas yang terletak didaerah di mana lingkungan internet tidak cukup berkembang. Untuk melakukan penelitian dan pengembangan teknologi diperlukan teknologi informasi dan sumber daya ma..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.600506,
+          "is_relevant": false,
+          "snippet": "Universitas Merangin (disingkat UNIMER) adalah perguruan tinggi swasta yang berada di Bangko, Merangin, provinsi Jambi, Indonesia. Saat ini dipimpin oleh Rektor Assoc. Prof. Dr. Mardalena, S.S., M.Pd.B.I., dengan terdapat 18 program studi d..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.59676,
+          "is_relevant": false,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom...",
+          "bm25_rank": 1,
+          "bm25_score": 20.5812,
+          "semantic_rank": 1,
+          "semantic_score": 0.7638
+        },
+        {
+          "rank": 2,
+          "doc_id": "D5",
+          "title": "Institut Teknologi Sumatera",
+          "url": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sumatera",
+          "score": 0.032002,
+          "is_relevant": false,
+          "snippet": "Institut Teknologi Sumatera (disingkat ITERA) adalah sebuah institut teknologi negeri penelitian yang berada di Lampung Selatan, Lampung, Indonesia. Diresmikan oleh Presiden Susilo Bambang Yudhoyono pada 2014, ITERA merupakan salah satu upa...",
+          "bm25_rank": 3,
+          "bm25_score": 7.247,
+          "semantic_rank": 2,
+          "semantic_score": 0.6298
+        },
+        {
+          "rank": 3,
+          "doc_id": "D79",
+          "title": "School on Internet Asia",
+          "url": "https://id.wikipedia.org/wiki/School_on_Internet_Asia",
+          "score": 0.031025,
+          "is_relevant": false,
+          "snippet": "...tuk menyebarkan, dan lebih layak untuk dipakai di universitas yang terletak didaerah di mana lingkungan internet tidak cukup berkembang. Untuk melakukan penelitian dan pengembangan teknologi diperlukan teknologi informasi dan sumber daya ma...",
+          "bm25_rank": 6,
+          "bm25_score": 5.8406,
+          "semantic_rank": 3,
+          "semantic_score": 0.6225
+        },
+        {
+          "rank": 4,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 0.030118,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Pertahanan Nasional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagia...",
+          "bm25_rank": 4,
+          "bm25_score": 6.5721,
+          "semantic_rank": 9,
+          "semantic_score": 0.5795
+        },
+        {
+          "rank": 5,
+          "doc_id": "D61",
+          "title": "Universitas Teknologi Brunei",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Brunei",
+          "score": 0.029644,
+          "is_relevant": false,
+          "snippet": "Universitas Teknologi Brunei (Singkatan: UTB; bahasa Inggris: Brunei Technological University; bahasa Melayu: Universiti Teknologi Brunei Jawi: يونيبرسيتي تيكنولوݢي بروني), sebelumnya dikenal dengan nama Institut Teknologi Brunei (ITB) adal...",
+          "bm25_rank": 9,
+          "bm25_score": 4.5093,
+          "semantic_rank": 6,
+          "semantic_score": 0.5897
+        }
+      ]
+    }
+  },
+  "Q9": {
+    "query": "fakultas ilmu komputer",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D26"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas fakultas ilmu komputer",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.443098,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.26629,
+          "is_relevant": false,
+          "snippet": "...M.Pd.B.I., dengan terdapat 18 program studi dan 4 fakultas, yakni Fakultas Ekonomi dan Bisnis, Fakultas Hukum, Fakultas Keguruan dan Ilmu Pendidikan, Fakultas Sains dan Teknologi."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D82",
+          "title": "Universitas Negeri Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Negeri_Surabaya",
+          "score": 0.237156,
+          "is_relevant": false,
+          "snippet": "...belumnya bernama IKIP Surabaya. UNESA memiliki 12 fakultas; 6 fakultas berada di kompleks Kampus Ketintang: Fakultas Teknik (FT), Fakultas Ekonomika dan Bisnis (FEB), Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), serta Fakultas Ilm..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D25",
+          "title": "Universitas Ilmu Sosial Singapura",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Ilmu_Sosial_Singapura",
+          "score": 0.220674,
+          "is_relevant": false,
+          "snippet": "Universitas Ilmu Sosial Singapura atau Singapore University of Social Sciences (SUSS) adalah sebuah universitas swasta yang dibentuk pada tahun 2005 di Singapura. SUSS berlokasi di 463 Clementi Rd, Singapura 599494. Kampus utama universitas..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 0.198364,
+          "is_relevant": false,
+          "snippet": "Etika komputer adalah seperangkat asas atau nilai yang berkenaan dengan penggunaan komputer. Etika komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompo..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 12.199155,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D82",
+          "title": "Universitas Negeri Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Negeri_Surabaya",
+          "score": 7.561014,
+          "is_relevant": false,
+          "snippet": "...belumnya bernama IKIP Surabaya. UNESA memiliki 12 fakultas; 6 fakultas berada di kompleks Kampus Ketintang: Fakultas Teknik (FT), Fakultas Ekonomika dan Bisnis (FEB), Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), serta Fakultas Ilm..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D25",
+          "title": "Universitas Ilmu Sosial Singapura",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Ilmu_Sosial_Singapura",
+          "score": 7.229073,
+          "is_relevant": false,
+          "snippet": "Universitas Ilmu Sosial Singapura atau Singapore University of Social Sciences (SUSS) adalah sebuah universitas swasta yang dibentuk pada tahun 2005 di Singapura. SUSS berlokasi di 463 Clementi Rd, Singapura 599494. Kampus utama universitas..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 6.860356,
+          "is_relevant": false,
+          "snippet": "...M.Pd.B.I., dengan terdapat 18 program studi dan 4 fakultas, yakni Fakultas Ekonomi dan Bisnis, Fakultas Hukum, Fakultas Keguruan dan Ilmu Pendidikan, Fakultas Sains dan Teknologi."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 6.814582,
+          "is_relevant": false,
+          "snippet": "Teknik komputer (disebut juga teknik sistem komputer) atau rekayasa komputer (bahasa Inggris: computer engineering) adalah suatu disiplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.667141,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 0.648998,
+          "is_relevant": false,
+          "snippet": "Teknik komputer (disebut juga teknik sistem komputer) atau rekayasa komputer (bahasa Inggris: computer engineering) adalah suatu disiplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.621377,
+          "is_relevant": false,
+          "snippet": "...Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program studi itu adalah: D3 Manajemen Informatik..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D1",
+          "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Pendidikan_Tinggi,_Sains,_dan_Teknologi_Republik_Indonesia",
+          "score": 0.546091,
+          "is_relevant": false,
+          "snippet": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia (disingkat Kemdiktisaintek RI) adalah kementerian yang bertugas menyelenggarakan dan melaksanakan kebijakan di bidang Pendidikan Tinggi, Sains, dan Teknologi. Sejak tang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.538972,
+          "is_relevant": false,
+          "snippet": "...M.Pd.B.I., dengan terdapat 18 program studi dan 4 fakultas, yakni Fakultas Ekonomi dan Bisnis, Fakultas Hukum, Fakultas Keguruan dan Ilmu Pendidikan, Fakultas Sains dan Teknologi."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom...",
+          "bm25_rank": 1,
+          "bm25_score": 12.1992,
+          "semantic_rank": 1,
+          "semantic_score": 0.6671
+        },
+        {
+          "rank": 2,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 0.031514,
+          "is_relevant": false,
+          "snippet": "Teknik komputer (disebut juga teknik sistem komputer) atau rekayasa komputer (bahasa Inggris: computer engineering) adalah suatu disiplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi...",
+          "bm25_rank": 5,
+          "bm25_score": 6.8146,
+          "semantic_rank": 2,
+          "semantic_score": 0.649
+        },
+        {
+          "rank": 3,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.03101,
+          "is_relevant": false,
+          "snippet": "...M.Pd.B.I., dengan terdapat 18 program studi dan 4 fakultas, yakni Fakultas Ekonomi dan Bisnis, Fakultas Hukum, Fakultas Keguruan dan Ilmu Pendidikan, Fakultas Sains dan Teknologi.",
+          "bm25_rank": 4,
+          "bm25_score": 6.8604,
+          "semantic_rank": 5,
+          "semantic_score": 0.539
+        },
+        {
+          "rank": 4,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.029572,
+          "is_relevant": false,
+          "snippet": "...Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program studi itu adalah: D3 Manajemen Informatik...",
+          "bm25_rank": 13,
+          "bm25_score": 3.3991,
+          "semantic_rank": 3,
+          "semantic_score": 0.6214
+        },
+        {
+          "rank": 5,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 0.028778,
+          "is_relevant": false,
+          "snippet": "Etika komputer adalah seperangkat asas atau nilai yang berkenaan dengan penggunaan komputer. Etika komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompo...",
+          "bm25_rank": 10,
+          "bm25_score": 4.8494,
+          "semantic_rank": 9,
+          "semantic_score": 0.5023
+        }
+      ]
+    }
+  },
+  "Q10": {
+    "query": "universitas islam negeri surabaya",
+    "query_type": "tugas2_original",
+    "relevant_doc_ids": [
+      "D16"
+    ],
+    "criteria": "Dokumen asli ground truth Tugas 2 yang membahas UIN Sunan Ampel Surabaya",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D16",
+          "title": "Universitas Islam Negeri Sunan Ampel Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Islam_Negeri_Sunan_Ampel_Surabaya",
+          "score": 0.380803,
+          "is_relevant": true,
+          "snippet": "Universitas Islam Negeri Sunan Ampel Surabaya disingkat UIN Sunan Ampel atau UINSA (didirikan pada 5 Juli 1965 dengan nama IAIN Surabaya) adalah Perguruan Tinggi Keagamaan Islam Negeri yang berlokasi di Surabaya, Jawa Timur. Perguruan tingg..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D82",
+          "title": "Universitas Negeri Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Negeri_Surabaya",
+          "score": 0.236401,
+          "is_relevant": false,
+          "snippet": "Universitas Negeri Surabaya (disingkat sebagai UNESA, bahasa Jawa: ꦈꦤꦶꦮ꦳ꦺꦫꦶꦱ꧀ꦠꦱ꧀ꦤꦒꦫꦯꦸꦫꦨꦪ, translit. Universitas Nagara Surabaya) adalah sebuah Perguruan Tinggi Negeri yang terletak di Surabaya, Jawa Timur, Indonesia. UNESA didirikan pada 19..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D122",
+          "title": "Daftar perguruan tinggi Islam swasta di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_Islam_swasta_di_Indonesia",
+          "score": 0.227377,
+          "is_relevant": false,
+          "snippet": "Perguruan Tinggi Keagamaan Islam Swasta (PTKIS) adalah perguruan tinggi di Indonesia yang pembinaannya berada di bawah Kementerian Agama. Secara teknis akademik, pembinaan perguruan tinggi keagamaan Islam negeri dilakukan oleh Kementerian P..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D123",
+          "title": "Daftar perguruan tinggi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_di_Indonesia",
+          "score": 0.207137,
+          "is_relevant": false,
+          "snippet": "Halaman ini memuat daftar universitas di Indonesia. Daftar ini tidak dimaksudkan sebagai suatu daftar yang lengkap atau selalu terbarui. Jika Anda melihat artikel yang seharusnya tercantum di sini, silakan sunting halaman ini dan tambahkan..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.145309,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D16",
+          "title": "Universitas Islam Negeri Sunan Ampel Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Islam_Negeri_Sunan_Ampel_Surabaya",
+          "score": 15.847241,
+          "is_relevant": true,
+          "snippet": "Universitas Islam Negeri Sunan Ampel Surabaya disingkat UIN Sunan Ampel atau UINSA (didirikan pada 5 Juli 1965 dengan nama IAIN Surabaya) adalah Perguruan Tinggi Keagamaan Islam Negeri yang berlokasi di Surabaya, Jawa Timur. Perguruan tingg..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D82",
+          "title": "Universitas Negeri Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Negeri_Surabaya",
+          "score": 10.619579,
+          "is_relevant": false,
+          "snippet": "Universitas Negeri Surabaya (disingkat sebagai UNESA, bahasa Jawa: ꦈꦤꦶꦮ꦳ꦺꦫꦶꦱ꧀ꦠꦱ꧀ꦤꦒꦫꦯꦸꦫꦨꦪ, translit. Universitas Nagara Surabaya) adalah sebuah Perguruan Tinggi Negeri yang terletak di Surabaya, Jawa Timur, Indonesia. UNESA didirikan pada 19..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D122",
+          "title": "Daftar perguruan tinggi Islam swasta di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_Islam_swasta_di_Indonesia",
+          "score": 9.532352,
+          "is_relevant": false,
+          "snippet": "Perguruan Tinggi Keagamaan Islam Swasta (PTKIS) adalah perguruan tinggi di Indonesia yang pembinaannya berada di bawah Kementerian Agama. Secara teknis akademik, pembinaan perguruan tinggi keagamaan Islam negeri dilakukan oleh Kementerian P..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D123",
+          "title": "Daftar perguruan tinggi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_di_Indonesia",
+          "score": 8.708468,
+          "is_relevant": false,
+          "snippet": "Halaman ini memuat daftar universitas di Indonesia. Daftar ini tidak dimaksudkan sebagai suatu daftar yang lengkap atau selalu terbarui. Jika Anda melihat artikel yang seharusnya tercantum di sini, silakan sunting halaman ini dan tambahkan..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D14",
+          "title": "Fauzan",
+          "url": "https://id.wikipedia.org/wiki/Fauzan",
+          "score": 7.893629,
+          "is_relevant": false,
+          "snippet": "...1 Oktober 2024. Ia pernah menjabat sebagai Rektor Universitas Muhammadiyah Malang (UMM) selama dua periode sejak 2016 hingga 2024. Ia juga merupakan guru besar UMM di bidang pendidikan serta penggagas Program Profesor Penggerak Pembangunan..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D122",
+          "title": "Daftar perguruan tinggi Islam swasta di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_Islam_swasta_di_Indonesia",
+          "score": 0.75642,
+          "is_relevant": false,
+          "snippet": "Perguruan Tinggi Keagamaan Islam Swasta (PTKIS) adalah perguruan tinggi di Indonesia yang pembinaannya berada di bawah Kementerian Agama. Secara teknis akademik, pembinaan perguruan tinggi keagamaan Islam negeri dilakukan oleh Kementerian P..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D16",
+          "title": "Universitas Islam Negeri Sunan Ampel Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Islam_Negeri_Sunan_Ampel_Surabaya",
+          "score": 0.660732,
+          "is_relevant": true,
+          "snippet": "Universitas Islam Negeri Sunan Ampel Surabaya disingkat UIN Sunan Ampel atau UINSA (didirikan pada 5 Juli 1965 dengan nama IAIN Surabaya) adalah Perguruan Tinggi Keagamaan Islam Negeri yang berlokasi di Surabaya, Jawa Timur. Perguruan tingg..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D37",
+          "title": "STKIP Muhammadiyah Kuningan",
+          "url": "https://id.wikipedia.org/wiki/STKIP_Muhammadiyah_Kuningan",
+          "score": 0.660629,
+          "is_relevant": false,
+          "snippet": "...angan, pengabdian kepada masyarakat dan dakwah Al-Islam dan Kemuhammadiyahan."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D30",
+          "title": "Universitas Merangin",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Merangin",
+          "score": 0.618356,
+          "is_relevant": false,
+          "snippet": "Universitas Merangin (disingkat UNIMER) adalah perguruan tinggi swasta yang berada di Bangko, Merangin, provinsi Jambi, Indonesia. Saat ini dipimpin oleh Rektor Assoc. Prof. Dr. Mardalena, S.S., M.Pd.B.I., dengan terdapat 18 program studi d..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D45",
+          "title": "Sekolah Tinggi Teknologi Muhammadiyah Kebumen",
+          "url": "https://id.wikipedia.org/wiki/Sekolah_Tinggi_Teknologi_Muhammadiyah_Kebumen",
+          "score": 0.608492,
+          "is_relevant": false,
+          "snippet": "Sekolah Tinggi Teknologi Muhammadiyah Kebumen merupakan salah satu perguruan tinggi swasta di bawah naungan amal usaha Muhammadiyah. Memasuki era globalisasi, STT Muhammadiyah Kebumen berusaha untuk terus meningkatkan kuantitas dan kualitas..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D16",
+          "title": "Universitas Islam Negeri Sunan Ampel Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Islam_Negeri_Sunan_Ampel_Surabaya",
+          "score": 0.032522,
+          "is_relevant": true,
+          "snippet": "Universitas Islam Negeri Sunan Ampel Surabaya disingkat UIN Sunan Ampel atau UINSA (didirikan pada 5 Juli 1965 dengan nama IAIN Surabaya) adalah Perguruan Tinggi Keagamaan Islam Negeri yang berlokasi di Surabaya, Jawa Timur. Perguruan tingg...",
+          "bm25_rank": 1,
+          "bm25_score": 15.8472,
+          "semantic_rank": 2,
+          "semantic_score": 0.6607
+        },
+        {
+          "rank": 2,
+          "doc_id": "D122",
+          "title": "Daftar perguruan tinggi Islam swasta di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_Islam_swasta_di_Indonesia",
+          "score": 0.032266,
+          "is_relevant": false,
+          "snippet": "Perguruan Tinggi Keagamaan Islam Swasta (PTKIS) adalah perguruan tinggi di Indonesia yang pembinaannya berada di bawah Kementerian Agama. Secara teknis akademik, pembinaan perguruan tinggi keagamaan Islam negeri dilakukan oleh Kementerian P...",
+          "bm25_rank": 3,
+          "bm25_score": 9.5324,
+          "semantic_rank": 1,
+          "semantic_score": 0.7564
+        },
+        {
+          "rank": 3,
+          "doc_id": "D82",
+          "title": "Universitas Negeri Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Negeri_Surabaya",
+          "score": 0.030622,
+          "is_relevant": false,
+          "snippet": "Universitas Negeri Surabaya (disingkat sebagai UNESA, bahasa Jawa: ꦈꦤꦶꦮ꦳ꦺꦫꦶꦱ꧀ꦠꦱ꧀ꦤꦒꦫꦯꦸꦫꦨꦪ, translit. Universitas Nagara Surabaya) adalah sebuah Perguruan Tinggi Negeri yang terletak di Surabaya, Jawa Timur, Indonesia. UNESA didirikan pada 19...",
+          "bm25_rank": 2,
+          "bm25_score": 10.6196,
+          "semantic_rank": 9,
+          "semantic_score": 0.5713
+        },
+        {
+          "rank": 4,
+          "doc_id": "D57",
+          "title": "Universitas Mahidol",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Mahidol",
+          "score": 0.029412,
+          "is_relevant": false,
+          "snippet": "Universitas Mahidol (bahasa Thai: มหาวิทยาลัยมหิดล; RTGS: Mahawitthayalai Mahidon), atau disebut juga Mahidol University (disingkat MU), adalah sebuah universitas penelitian negeri dan otonom di Thailand. Universitas ini awalnya didirikan s...",
+          "bm25_rank": 8,
+          "bm25_score": 5.6718,
+          "semantic_rank": 8,
+          "semantic_score": 0.5785
+        },
+        {
+          "rank": 5,
+          "doc_id": "D123",
+          "title": "Daftar perguruan tinggi di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_di_Indonesia",
+          "score": 0.028283,
+          "is_relevant": false,
+          "snippet": "Halaman ini memuat daftar universitas di Indonesia. Daftar ini tidak dimaksudkan sebagai suatu daftar yang lengkap atau selalu terbarui. Jika Anda melihat artikel yang seharusnya tercantum di sini, silakan sunting halaman ini dan tambahkan...",
+          "bm25_rank": 4,
+          "bm25_score": 8.7085,
+          "semantic_rank": 19,
+          "semantic_score": 0.4209
+        }
+      ]
+    }
+  },
+  "Q11": {
+    "query": "pesawat luar angkasa dan penelitian antariksa",
+    "query_type": "semantik_parafrase",
+    "relevant_doc_ids": [
+      "D27",
+      "D32",
+      "D33",
+      "D42",
+      "D74"
+    ],
+    "criteria": "Dokumen yang membahas dirgantara, lembaga antariksa, wahana antariksa, atau roket",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D33",
+          "title": "Wahana antariksa",
+          "url": "https://id.wikipedia.org/wiki/Wahana_antariksa",
+          "score": 0.257452,
+          "is_relevant": true,
+          "snippet": "Wahana antariksa (singkatnya wantariksa) atau biasa juga disebut pesawat luar angkasa (bahasa Inggris: spacecraft, spaceship) merupakan sebuah kendaraan yang mengudara untuk penjelajahan luar angkasa. Yang disebut wantariksa termasuk perant..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 0.232362,
+          "is_relevant": true,
+          "snippet": "Institut Nasional untuk Penelitian Luar Angkasa (bahasa Portugis: Instituto Nacional de Pesquisas Espaciais) atau disingkat dengan INPE, adalah lembaga penelitian yang merupakan salah satu unit dari Kementerian Sains, Teknologi, dan Inovasi..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.205934,
+          "is_relevant": false,
+          "snippet": "Sains dan teknologi di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D27",
+          "title": "Dirgantara",
+          "url": "https://id.wikipedia.org/wiki/Dirgantara",
+          "score": 0.191859,
+          "is_relevant": true,
+          "snippet": "Dirgantara ialah ruang yang ada di sekeliling dan melingkupi bumi, terdiri atas ruang udara dan antariksa. Biasanya kata ini digunakan untuk merujuk pada industri yang meneliti, merancang, membuat, meluncurkan, dan memelihara kendaraan yang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D32",
+          "title": "Lembaga Penerbangan dan Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Lembaga_Penerbangan_dan_Antariksa_Nasional",
+          "score": 0.178508,
+          "is_relevant": true,
+          "snippet": "Lembaga Penerbangan dan Antariksa Nasional (disingkat LAPAN) adalah bekas lembaga pemerintah nonkementerian (LPNK) di Indonesia yang melaksanakan tugas pemerintahan di bidang penelitian dan pengembangan kedirgantaraan dan pemanfaatannya ser..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D33",
+          "title": "Wahana antariksa",
+          "url": "https://id.wikipedia.org/wiki/Wahana_antariksa",
+          "score": 16.274519,
+          "is_relevant": true,
+          "snippet": "Wahana antariksa (singkatnya wantariksa) atau biasa juga disebut pesawat luar angkasa (bahasa Inggris: spacecraft, spaceship) merupakan sebuah kendaraan yang mengudara untuk penjelajahan luar angkasa. Yang disebut wantariksa termasuk perant..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 14.197778,
+          "is_relevant": true,
+          "snippet": "Institut Nasional untuk Penelitian Luar Angkasa (bahasa Portugis: Instituto Nacional de Pesquisas Espaciais) atau disingkat dengan INPE, adalah lembaga penelitian yang merupakan salah satu unit dari Kementerian Sains, Teknologi, dan Inovasi..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 13.01906,
+          "is_relevant": false,
+          "snippet": "Sains dan teknologi di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D27",
+          "title": "Dirgantara",
+          "url": "https://id.wikipedia.org/wiki/Dirgantara",
+          "score": 11.677737,
+          "is_relevant": true,
+          "snippet": "Dirgantara ialah ruang yang ada di sekeliling dan melingkupi bumi, terdiri atas ruang udara dan antariksa. Biasanya kata ini digunakan untuk merujuk pada industri yang meneliti, merancang, membuat, meluncurkan, dan memelihara kendaraan yang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D74",
+          "title": "Roket",
+          "url": "https://id.wikipedia.org/wiki/Roket",
+          "score": 10.203607,
+          "is_relevant": true,
+          "snippet": "Roket merupakan wahana luar angkasa, peluru kendali, atau kendaraan terbang yang mendapatkan dorongan melalui reaksi roket terhadap keluarnya secara cepat bahan fluida dari keluaran mesin roket. Aksi dari keluaran dalam ruang bakar dan nozl..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D33",
+          "title": "Wahana antariksa",
+          "url": "https://id.wikipedia.org/wiki/Wahana_antariksa",
+          "score": 0.688308,
+          "is_relevant": true,
+          "snippet": "Wahana antariksa (singkatnya wantariksa) atau biasa juga disebut pesawat luar angkasa (bahasa Inggris: spacecraft, spaceship) merupakan sebuah kendaraan yang mengudara untuk penjelajahan luar angkasa. Yang disebut wantariksa termasuk perant..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D27",
+          "title": "Dirgantara",
+          "url": "https://id.wikipedia.org/wiki/Dirgantara",
+          "score": 0.570167,
+          "is_relevant": true,
+          "snippet": "Dirgantara ialah ruang yang ada di sekeliling dan melingkupi bumi, terdiri atas ruang udara dan antariksa. Biasanya kata ini digunakan untuk merujuk pada industri yang meneliti, merancang, membuat, meluncurkan, dan memelihara kendaraan yang..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 0.546498,
+          "is_relevant": true,
+          "snippet": "Institut Nasional untuk Penelitian Luar Angkasa (bahasa Portugis: Instituto Nacional de Pesquisas Espaciais) atau disingkat dengan INPE, adalah lembaga penelitian yang merupakan salah satu unit dari Kementerian Sains, Teknologi, dan Inovasi..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D32",
+          "title": "Lembaga Penerbangan dan Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Lembaga_Penerbangan_dan_Antariksa_Nasional",
+          "score": 0.531185,
+          "is_relevant": true,
+          "snippet": "Lembaga Penerbangan dan Antariksa Nasional (disingkat LAPAN) adalah bekas lembaga pemerintah nonkementerian (LPNK) di Indonesia yang melaksanakan tugas pemerintahan di bidang penelitian dan pengembangan kedirgantaraan dan pemanfaatannya ser..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D67",
+          "title": "Sistem Pemosisi Global",
+          "url": "https://id.wikipedia.org/wiki/Sistem_Pemosisi_Global",
+          "score": 0.50544,
+          "is_relevant": false,
+          "snippet": "...yal ini diterima oleh alat penerima di permukaan, dan digunakan untuk menentukan letak, kecepatan, arah, dan waktu. Sistem yang serupa dengan GPS antara lain GLONASS Rusia, Galileo Uni asia, IRC Indonesia. Sistem ini dikembangkan oleh Depar..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D33",
+          "title": "Wahana antariksa",
+          "url": "https://id.wikipedia.org/wiki/Wahana_antariksa",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Wahana antariksa (singkatnya wantariksa) atau biasa juga disebut pesawat luar angkasa (bahasa Inggris: spacecraft, spaceship) merupakan sebuah kendaraan yang mengudara untuk penjelajahan luar angkasa. Yang disebut wantariksa termasuk perant...",
+          "bm25_rank": 1,
+          "bm25_score": 16.2745,
+          "semantic_rank": 1,
+          "semantic_score": 0.6883
+        },
+        {
+          "rank": 2,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 0.032002,
+          "is_relevant": true,
+          "snippet": "Institut Nasional untuk Penelitian Luar Angkasa (bahasa Portugis: Instituto Nacional de Pesquisas Espaciais) atau disingkat dengan INPE, adalah lembaga penelitian yang merupakan salah satu unit dari Kementerian Sains, Teknologi, dan Inovasi...",
+          "bm25_rank": 2,
+          "bm25_score": 14.1978,
+          "semantic_rank": 3,
+          "semantic_score": 0.5465
+        },
+        {
+          "rank": 3,
+          "doc_id": "D27",
+          "title": "Dirgantara",
+          "url": "https://id.wikipedia.org/wiki/Dirgantara",
+          "score": 0.031754,
+          "is_relevant": true,
+          "snippet": "Dirgantara ialah ruang yang ada di sekeliling dan melingkupi bumi, terdiri atas ruang udara dan antariksa. Biasanya kata ini digunakan untuk merujuk pada industri yang meneliti, merancang, membuat, meluncurkan, dan memelihara kendaraan yang...",
+          "bm25_rank": 4,
+          "bm25_score": 11.6777,
+          "semantic_rank": 2,
+          "semantic_score": 0.5702
+        },
+        {
+          "rank": 4,
+          "doc_id": "D9",
+          "title": "Sains dan teknologi di Ukraina",
+          "url": "https://id.wikipedia.org/wiki/Sains_dan_teknologi_di_Ukraina",
+          "score": 0.030579,
+          "is_relevant": false,
+          "snippet": "Sains dan teknologi di Ukraina memiliki perkembangan modern dan asal sejarahnya pada abad ke-18 dan ke-19 dan terutama terkait dengan Akademi Kyiv Mohyla, Universitas Kyiv dan Universitas Kharkiv . Pendirian lembaga penelitian utama Ukraina...",
+          "bm25_rank": 3,
+          "bm25_score": 13.0191,
+          "semantic_rank": 8,
+          "semantic_score": 0.3394
+        },
+        {
+          "rank": 5,
+          "doc_id": "D32",
+          "title": "Lembaga Penerbangan dan Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Lembaga_Penerbangan_dan_Antariksa_Nasional",
+          "score": 0.03055,
+          "is_relevant": true,
+          "snippet": "Lembaga Penerbangan dan Antariksa Nasional (disingkat LAPAN) adalah bekas lembaga pemerintah nonkementerian (LPNK) di Indonesia yang melaksanakan tugas pemerintahan di bidang penelitian dan pengembangan kedirgantaraan dan pemanfaatannya ser...",
+          "bm25_rank": 7,
+          "bm25_score": 8.3986,
+          "semantic_rank": 4,
+          "semantic_score": 0.5312
+        }
+      ]
+    }
+  },
+  "Q12": {
+    "query": "aturan moral dan tanggung jawab penggunaan komputer serta mesin",
+    "query_type": "semantik_parafrase",
+    "relevant_doc_ids": [
+      "D120",
+      "D121"
+    ],
+    "criteria": "Dokumen yang membahas etika komputer dan etika mesin tanpa harus memuat kata aturan moral",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D121",
+          "title": "Etika mesin",
+          "url": "https://id.wikipedia.org/wiki/Etika_mesin",
+          "score": 0.201287,
+          "is_relevant": true,
+          "snippet": "Etika mesin merupakan seperangkat nilai yang mengatur dalam penggunaan teknologi secara menyeluruh, etika mesin berkaitan dengan memastikan bahwa perilaku mesin terhadap pengguna manusia, dan mungkin mesin lain, dapat diterima secara etis...."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 0.137786,
+          "is_relevant": true,
+          "snippet": "Etika komputer adalah seperangkat asas atau nilai yang berkenaan dengan penggunaan komputer. Etika komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompo..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D4",
+          "title": "Teknologi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi",
+          "score": 0.106518,
+          "is_relevant": false,
+          "snippet": "...kup baik alat yang berwujud seperti perkakas atau mesin, maupun yang tidak berwujud seperti perangkat lunak. Teknologi memainkan peran krusial dalam sains, rekayasa, dan kehidupan sehari-hari. Kemajuan teknologi telah memicu perubahan signi..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 0.101565,
+          "is_relevant": false,
+          "snippet": "Teknik komputer (disebut juga teknik sistem komputer) atau rekayasa komputer (bahasa Inggris: computer engineering) adalah suatu disiplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D101",
+          "title": "Badan Pemeriksa Keuangan Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Badan_Pemeriksa_Keuangan_Republik_Indonesia",
+          "score": 0.101514,
+          "is_relevant": false,
+          "snippet": "Badan Pemeriksa Keuangan Republik Indonesia (disingkat BPK RI, dulu disingkat BEPEKA) adalah lembaga negara dalam sistem ketatanegaraan Indonesia yang memiliki wewenang memeriksa pengelolaan dan tanggung jawab keuangan negara. Menurut UUD 1..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D121",
+          "title": "Etika mesin",
+          "url": "https://id.wikipedia.org/wiki/Etika_mesin",
+          "score": 10.922317,
+          "is_relevant": true,
+          "snippet": "Etika mesin merupakan seperangkat nilai yang mengatur dalam penggunaan teknologi secara menyeluruh, etika mesin berkaitan dengan memastikan bahwa perilaku mesin terhadap pengguna manusia, dan mungkin mesin lain, dapat diterima secara etis...."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D131",
+          "title": "Kadaster",
+          "url": "https://id.wikipedia.org/wiki/Kadaster",
+          "score": 9.292463,
+          "is_relevant": false,
+          "snippet": "...ingan-kepentingan atas tanah, yaitu hak, batasan, dan tanggung jawab dalam bentuk uraian geometrik (peta) dan daftar-daftar di suatu pemerintahan. Secara umum, kadaster dimaksudkan untuk pengelolaan hak atas tanah, nilai tanah, dan pemanfaa..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D101",
+          "title": "Badan Pemeriksa Keuangan Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Badan_Pemeriksa_Keuangan_Republik_Indonesia",
+          "score": 8.224648,
+          "is_relevant": false,
+          "snippet": "Badan Pemeriksa Keuangan Republik Indonesia (disingkat BPK RI, dulu disingkat BEPEKA) adalah lembaga negara dalam sistem ketatanegaraan Indonesia yang memiliki wewenang memeriksa pengelolaan dan tanggung jawab keuangan negara. Menurut UUD 1..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D105",
+          "title": "Bangunan hijau",
+          "url": "https://id.wikipedia.org/wiki/Bangunan_hijau",
+          "score": 8.204864,
+          "is_relevant": false,
+          "snippet": "...nan umum, atau menyelesaikan masalah yang menjadi tanggung jawab pemerintah setempat. Bangunan hijau (juga dikenal sebagai konstruksi hijau atau bangunan berkelanjutan) mengarah pada struktur dan pemakaian proses yang bertanggung jawab terh..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D74",
+          "title": "Roket",
+          "url": "https://id.wikipedia.org/wiki/Roket",
+          "score": 7.733671,
+          "is_relevant": false,
+          "snippet": "...keluarnya secara cepat bahan fluida dari keluaran mesin roket. Aksi dari keluaran dalam ruang bakar dan nozle pengembang, mampu membuat gas mengalir dengan kecepatan hipersonik sehingga menimbulkan dorongan reaktif yang besar untuk roket (s..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D121",
+          "title": "Etika mesin",
+          "url": "https://id.wikipedia.org/wiki/Etika_mesin",
+          "score": 0.72262,
+          "is_relevant": true,
+          "snippet": "Etika mesin merupakan seperangkat nilai yang mengatur dalam penggunaan teknologi secara menyeluruh, etika mesin berkaitan dengan memastikan bahwa perilaku mesin terhadap pengguna manusia, dan mungkin mesin lain, dapat diterima secara etis...."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 0.70578,
+          "is_relevant": true,
+          "snippet": "Etika komputer adalah seperangkat asas atau nilai yang berkenaan dengan penggunaan komputer. Etika komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompo..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 0.512979,
+          "is_relevant": false,
+          "snippet": "Teknik komputer (disebut juga teknik sistem komputer) atau rekayasa komputer (bahasa Inggris: computer engineering) adalah suatu disiplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D4",
+          "title": "Teknologi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi",
+          "score": 0.494019,
+          "is_relevant": false,
+          "snippet": "...kup baik alat yang berwujud seperti perkakas atau mesin, maupun yang tidak berwujud seperti perangkat lunak. Teknologi memainkan peran krusial dalam sains, rekayasa, dan kehidupan sehari-hari. Kemajuan teknologi telah memicu perubahan signi..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D10",
+          "title": "Teknologi olahraga",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_olahraga",
+          "score": 0.408229,
+          "is_relevant": false,
+          "snippet": "Teknologi olahraga adalah studi dan penggunaan teknologi presisi modern dalam olahraga. Teknologi olahraga digunakan untuk membawa olahraga ke tingkat berikutnya dengan bantuan ilmu pengetahuan modern. Teknologi olahraga juga dapat diartika..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D121",
+          "title": "Etika mesin",
+          "url": "https://id.wikipedia.org/wiki/Etika_mesin",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Etika mesin merupakan seperangkat nilai yang mengatur dalam penggunaan teknologi secara menyeluruh, etika mesin berkaitan dengan memastikan bahwa perilaku mesin terhadap pengguna manusia, dan mungkin mesin lain, dapat diterima secara etis....",
+          "bm25_rank": 1,
+          "bm25_score": 10.9223,
+          "semantic_rank": 1,
+          "semantic_score": 0.7226
+        },
+        {
+          "rank": 2,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 0.031281,
+          "is_relevant": true,
+          "snippet": "Etika komputer adalah seperangkat asas atau nilai yang berkenaan dengan penggunaan komputer. Etika komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompo...",
+          "bm25_rank": 6,
+          "bm25_score": 7.6075,
+          "semantic_rank": 2,
+          "semantic_score": 0.7058
+        },
+        {
+          "rank": 3,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 0.030579,
+          "is_relevant": false,
+          "snippet": "Teknik komputer (disebut juga teknik sistem komputer) atau rekayasa komputer (bahasa Inggris: computer engineering) adalah suatu disiplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi...",
+          "bm25_rank": 8,
+          "bm25_score": 6.7904,
+          "semantic_rank": 3,
+          "semantic_score": 0.513
+        },
+        {
+          "rank": 4,
+          "doc_id": "D4",
+          "title": "Teknologi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi",
+          "score": 0.03055,
+          "is_relevant": false,
+          "snippet": "...kup baik alat yang berwujud seperti perkakas atau mesin, maupun yang tidak berwujud seperti perangkat lunak. Teknologi memainkan peran krusial dalam sains, rekayasa, dan kehidupan sehari-hari. Kemajuan teknologi telah memicu perubahan signi...",
+          "bm25_rank": 7,
+          "bm25_score": 7.464,
+          "semantic_rank": 4,
+          "semantic_score": 0.494
+        },
+        {
+          "rank": 5,
+          "doc_id": "D10",
+          "title": "Teknologi olahraga",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_olahraga",
+          "score": 0.029877,
+          "is_relevant": false,
+          "snippet": "Teknologi olahraga adalah studi dan penggunaan teknologi presisi modern dalam olahraga. Teknologi olahraga digunakan untuk membawa olahraga ke tingkat berikutnya dengan bantuan ilmu pengetahuan modern. Teknologi olahraga juga dapat diartika...",
+          "bm25_rank": 9,
+          "bm25_score": 5.6922,
+          "semantic_rank": 5,
+          "semantic_score": 0.4082
+        }
+      ]
+    }
+  },
+  "Q13": {
+    "query": "pengolahan data angka secara kuantitatif dan statistika",
+    "query_type": "semantik_parafrase",
+    "relevant_doc_ids": [
+      "D50",
+      "D108"
+    ],
+    "criteria": "Dokumen yang membahas disiplin ilmu data dan bioinformatika berbasis analisis kuantitatif",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 0.286496,
+          "is_relevant": true,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D108",
+          "title": "Bioinformatika",
+          "url": "https://id.wikipedia.org/wiki/Bioinformatika",
+          "score": 0.157709,
+          "is_relevant": true,
+          "snippet": "...ri penerapan teknik komputasional untuk mengelola dan menganalisis informasi yang terkandung di dalam makromolekul biologis secara kuantitatif.Bidang ini mencakup penerapan metode-metode matematika, statistika, dan informatika untuk memecah..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 0.067577,
+          "is_relevant": false,
+          "snippet": "...iplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi elektro arus lemah yang lebih berfokus pada sistem rangkaian digital, sistem komunikasi data pada frekuensi radio, dan elektronika..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D140",
+          "title": "Teknologi informasi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_informasi",
+          "score": 0.060276,
+          "is_relevant": false,
+          "snippet": "...am membuat, mengubah, menyimpan, mengomunikasikan dan/atau menyebarkan informasi. TI menyatukan komputasi dan komunikasi berkecepatan tinggi untuk data, suara, dan video. Contoh dari Teknologi Informasi bukan hanya berupa komputer pribadi,..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D112",
+          "title": "Daftar penemuan dan penciptaan Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Daftar_penemuan_dan_penciptaan_Indonesia",
+          "score": 0.054215,
+          "is_relevant": false,
+          "snippet": "Daftar penemuan dan penciptaan Indonesia ini memerinci kesenian dan teknik pribumi, kreasi budaya, penemuan ilmiah, produk-produk karya anak bangsa, dan sumbangsih rakyat di kepulauan Indonesia — baik negara kuno dan modern Indonesia. Sejak..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 16.590369,
+          "is_relevant": true,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D108",
+          "title": "Bioinformatika",
+          "url": "https://id.wikipedia.org/wiki/Bioinformatika",
+          "score": 14.030245,
+          "is_relevant": true,
+          "snippet": "...ri penerapan teknik komputasional untuk mengelola dan menganalisis informasi yang terkandung di dalam makromolekul biologis secara kuantitatif.Bidang ini mencakup penerapan metode-metode matematika, statistika, dan informatika untuk memecah..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D139",
+          "title": "Teknik komputer",
+          "url": "https://id.wikipedia.org/wiki/Teknik_komputer",
+          "score": 6.332395,
+          "is_relevant": false,
+          "snippet": "...iplin khusus yang mengkombinasikan teknik elektro dan ilmu komputer. Seorang teknisi komputer adalah teknisi elektro arus lemah yang lebih berfokus pada sistem rangkaian digital, sistem komunikasi data pada frekuensi radio, dan elektronika..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D140",
+          "title": "Teknologi informasi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_informasi",
+          "score": 5.472721,
+          "is_relevant": false,
+          "snippet": "...am membuat, mengubah, menyimpan, mengomunikasikan dan/atau menyebarkan informasi. TI menyatukan komputasi dan komunikasi berkecepatan tinggi untuk data, suara, dan video. Contoh dari Teknologi Informasi bukan hanya berupa komputer pribadi,..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D73",
+          "title": "Kemitraan publik-swasta terintegrasi dan supranasional",
+          "url": "https://id.wikipedia.org/wiki/Kemitraan_publik-swasta_terintegrasi_dan_supranasional",
+          "score": 4.733293,
+          "is_relevant": false,
+          "snippet": "Kemitraan publik-swasta terintegrasi dan supranasional yang dibentuk untuk mengumpulkan sumber daya teknologi serta finansial dari Uni Eropa, negara-negara anggotanya dan konsorsium industri swasta. Mandat utama dari inisiatif ini adalah pe..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 0.434159,
+          "is_relevant": true,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D108",
+          "title": "Bioinformatika",
+          "url": "https://id.wikipedia.org/wiki/Bioinformatika",
+          "score": 0.366267,
+          "is_relevant": true,
+          "snippet": "...ri penerapan teknik komputasional untuk mengelola dan menganalisis informasi yang terkandung di dalam makromolekul biologis secara kuantitatif.Bidang ini mencakup penerapan metode-metode matematika, statistika, dan informatika untuk memecah..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D126",
+          "title": "Diagnosis",
+          "url": "https://id.wikipedia.org/wiki/Diagnosis",
+          "score": 0.316902,
+          "is_relevant": false,
+          "snippet": "Diagnosis adalah proses identifikasi sifat dan penyebab suatu fenomena. Diagnosis digunakan dalam berbagai disiplin ilmu untuk menentukan hubungan \"sebab dan akibat\", dengan variasi dalam penerapan logika, analisis, dan pengalaman. Dalam re..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D21",
+          "title": "Amalia Adininggar Widyasanti",
+          "url": "https://id.wikipedia.org/wiki/Amalia_Adininggar_Widyasanti",
+          "score": 0.309225,
+          "is_relevant": false,
+          "snippet": "Amalia Adininggar Widyasanti adalah birokrat dan insinyur asal Jawa Barat, yang saat ini menjabat sebagai Kepala Badan Pusat Statistik (BPS) sejak 19 Februari 2025. Ia dilantik oleh Presiden Prabowo Subianto bersama dengan Wakil Kepala Bada..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D73",
+          "title": "Kemitraan publik-swasta terintegrasi dan supranasional",
+          "url": "https://id.wikipedia.org/wiki/Kemitraan_publik-swasta_terintegrasi_dan_supranasional",
+          "score": 0.280275,
+          "is_relevant": false,
+          "snippet": "Kemitraan publik-swasta terintegrasi dan supranasional yang dibentuk untuk mengumpulkan sumber daya teknologi serta finansial dari Uni Eropa, negara-negara anggotanya dan konsorsium industri swasta. Mandat utama dari inisiatif ini adalah pe..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D50",
+          "title": "Ilmu data",
+          "url": "https://id.wikipedia.org/wiki/Ilmu_data",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "Artikel ini bukan mengenai Ilmu informasi. Ilmu data (bahasa Inggris: data science) atau sains data adalah suatu disiplin ilmu yang khusus mempelajari data, khususnya data kuantitatif (data numerik), baik yang terstruktur maupun tidak terst...",
+          "bm25_rank": 1,
+          "bm25_score": 16.5904,
+          "semantic_rank": 1,
+          "semantic_score": 0.4342
+        },
+        {
+          "rank": 2,
+          "doc_id": "D108",
+          "title": "Bioinformatika",
+          "url": "https://id.wikipedia.org/wiki/Bioinformatika",
+          "score": 0.032258,
+          "is_relevant": true,
+          "snippet": "...ri penerapan teknik komputasional untuk mengelola dan menganalisis informasi yang terkandung di dalam makromolekul biologis secara kuantitatif.Bidang ini mencakup penerapan metode-metode matematika, statistika, dan informatika untuk memecah...",
+          "bm25_rank": 2,
+          "bm25_score": 14.0302,
+          "semantic_rank": 2,
+          "semantic_score": 0.3663
+        },
+        {
+          "rank": 3,
+          "doc_id": "D73",
+          "title": "Kemitraan publik-swasta terintegrasi dan supranasional",
+          "url": "https://id.wikipedia.org/wiki/Kemitraan_publik-swasta_terintegrasi_dan_supranasional",
+          "score": 0.030769,
+          "is_relevant": false,
+          "snippet": "Kemitraan publik-swasta terintegrasi dan supranasional yang dibentuk untuk mengumpulkan sumber daya teknologi serta finansial dari Uni Eropa, negara-negara anggotanya dan konsorsium industri swasta. Mandat utama dari inisiatif ini adalah pe...",
+          "bm25_rank": 5,
+          "bm25_score": 4.7333,
+          "semantic_rank": 5,
+          "semantic_score": 0.2803
+        },
+        {
+          "rank": 4,
+          "doc_id": "D140",
+          "title": "Teknologi informasi",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_informasi",
+          "score": 0.030331,
+          "is_relevant": false,
+          "snippet": "...am membuat, mengubah, menyimpan, mengomunikasikan dan/atau menyebarkan informasi. TI menyatukan komputasi dan komunikasi berkecepatan tinggi untuk data, suara, dan video. Contoh dari Teknologi Informasi bukan hanya berupa komputer pribadi,...",
+          "bm25_rank": 4,
+          "bm25_score": 5.4727,
+          "semantic_rank": 8,
+          "semantic_score": 0.2196
+        },
+        {
+          "rank": 5,
+          "doc_id": "D138",
+          "title": "Sumber daya manusia",
+          "url": "https://id.wikipedia.org/wiki/Sumber_daya_manusia",
+          "score": 0.02781,
+          "is_relevant": false,
+          "snippet": "...di sebuah organisasi sebagai penggerak, pemikir, dan perencana untuk mencapai tujuan organisasi tersebut. Karyawan bukan sebagai sumber daya belaka, melainkan lebih berupa modal atau aset bagi institusi atau organisasi. Karena itu kemudian...",
+          "bm25_rank": 19,
+          "bm25_score": 1.927,
+          "semantic_rank": 6,
+          "semantic_score": 0.2448
+        }
+      ]
+    }
+  },
+  "Q14": {
+    "query": "lomba karya ilmiah dan riset pelajar sekolah",
+    "query_type": "semantik_parafrase",
+    "relevant_doc_ids": [
+      "D13",
+      "D43"
+    ],
+    "criteria": "Dokumen yang membahas kompetisi sains dan penelitian ilmiah bagi siswa SD, SMP, atau SMA",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D76",
+          "title": "SMK Negeri 3 Kota Tangerang",
+          "url": "https://id.wikipedia.org/wiki/SMK_Negeri_3_Kota_Tangerang",
+          "score": 0.164988,
+          "is_relevant": false,
+          "snippet": "SMK Negeri 3 Kota Tangerang, merupakan salah satu Sekolah Menengah Kejuruan Negeri yang ada di Kota Tangerang Provinsi Banten, Indonesia. Sama dengan SMA pada umumnya di Indonesia masa pendidikan sekolah di SMK Negeri 3 Kota Tangerang ditem..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.149211,
+          "is_relevant": true,
+          "snippet": "...disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Prestasi Nasional - Kementerian Pendidikan Dasar..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D72",
+          "title": "SMK Telkom Jakarta",
+          "url": "https://id.wikipedia.org/wiki/SMK_Telkom_Jakarta",
+          "score": 0.09481,
+          "is_relevant": false,
+          "snippet": "Sekolah Menengah Kejuruan Telkom Jakarta adalah salah satu sekolah yang berada dalam naungan Yayasan Pendidikan Telkom. Sekolah ini didirikan pada tahun 1992 dengan nama Sekolah Teknik Menengah Telkom Sandhy Putra Jakarta, lalu menjadi SMK..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D60",
+          "title": "MAN IC Serpong",
+          "url": "https://id.wikipedia.org/wiki/MAN_IC_Serpong",
+          "score": 0.089163,
+          "is_relevant": false,
+          "snippet": "...adalah salah satu cabang dari MAN Insan Cendekia, sekolah setingkat SMA. Terletak di Jalan Cendekia No. 1 Sektor XI BSD City, Kel. Ciater, Kec. Serpong, Kota Tangerang Selatan, Banten. Madrasah ini adalah madrasah pertama di Indonesia yang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 0.087118,
+          "is_relevant": false,
+          "snippet": "...sional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagian dari Proyek 211, Proyek 985, dan..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 11.458825,
+          "is_relevant": true,
+          "snippet": "...disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Prestasi Nasional - Kementerian Pendidikan Dasar..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D76",
+          "title": "SMK Negeri 3 Kota Tangerang",
+          "url": "https://id.wikipedia.org/wiki/SMK_Negeri_3_Kota_Tangerang",
+          "score": 9.461505,
+          "is_relevant": false,
+          "snippet": "SMK Negeri 3 Kota Tangerang, merupakan salah satu Sekolah Menengah Kejuruan Negeri yang ada di Kota Tangerang Provinsi Banten, Indonesia. Sama dengan SMA pada umumnya di Indonesia masa pendidikan sekolah di SMK Negeri 3 Kota Tangerang ditem..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D60",
+          "title": "MAN IC Serpong",
+          "url": "https://id.wikipedia.org/wiki/MAN_IC_Serpong",
+          "score": 7.949895,
+          "is_relevant": false,
+          "snippet": "...adalah salah satu cabang dari MAN Insan Cendekia, sekolah setingkat SMA. Terletak di Jalan Cendekia No. 1 Sektor XI BSD City, Kel. Ciater, Kec. Serpong, Kota Tangerang Selatan, Banten. Madrasah ini adalah madrasah pertama di Indonesia yang..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D53",
+          "title": "Universitas Teknologi Pertahanan Nasional",
+          "url": "https://id.wikipedia.org/wiki/Universitas_Teknologi_Pertahanan_Nasional",
+          "score": 6.178527,
+          "is_relevant": false,
+          "snippet": "...sional (NUDT; 中国人民解放军国防科学技术大学) adalah universitas riset publik nasional yang berkantor pusat di Kaifu, Changsha, Hunan, Tiongkok. Ia berafiliasi dengan Komisi Militer Pusat. Universitas ini merupakan bagian dari Proyek 211, Proyek 985, dan..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 5.603374,
+          "is_relevant": false,
+          "snippet": "...alah satu unit dari Kementerian Sains, Teknologi, dan Inovasi Brasil, yang bertujuan adalah membina penelitian ilmiah dan aplikasi teknologi dan personel yang berkualifikasi di bidang ruang dan ilmu atmosfer, teknik ruang, dan teknologi rua..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.567339,
+          "is_relevant": true,
+          "snippet": "...disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Prestasi Nasional - Kementerian Pendidikan Dasar..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D13",
+          "title": "Olimpiade Sains Nasional Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+          "score": 0.51589,
+          "is_relevant": true,
+          "snippet": "...(KSN), merupakan ajang kompetisi tahunan dalam bidang sains bagi para siswa SD, SMP, dan SMA serta yang sederajat di seluruh Indonesia. Kompetisi ini diselenggarakan oleh Pusat Prestasi Nasional di bawah Kementerian Pendidikan Dasar dan Me..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D26",
+          "title": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara",
+          "url": "https://id.wikipedia.org/wiki/Fakultas_Ilmu_Komputer_dan_Teknologi_Informasi_Universitas_Sumatera_Utara",
+          "score": 0.489423,
+          "is_relevant": false,
+          "snippet": "Fakultas Ilmu Komputer dan Teknologi Informasi Universitas Sumatera Utara, atau sering disebut juga Fasilkom-TI USU adalah salah satu fakultas di Universitas Sumatera Utara yang didirikan pada 06 September 2011. Program di Fakultas Ilmu Kom..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.463729,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D11",
+          "title": "Sejarah ilmu",
+          "url": "https://id.wikipedia.org/wiki/Sejarah_ilmu",
+          "score": 0.453713,
+          "is_relevant": false,
+          "snippet": "...u adalah kajian tentang sejarah perkembangan ilmu dan pengetahuan ilmiah, termasuk ilmu alam dan ilmu sosial. (sejarah seni dan humaniora disebut sebagai sejarah filologi) Dari abad ke-18 sampai akhir abad ke-20, sejarah sains, khususnya il..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D43",
+          "title": "Olimpiade Penelitian Siswa Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Olimpiade_Penelitian_Siswa_Indonesia",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "...disingkat OPSI adalah ajang kompetisi penelitian ilmiah tahunan bagi siswa SMP dan SMA sederajat, baik berupa karya tulis maupun temuan (invention). Kompetisi ini diselenggarakan oleh Pusat Prestasi Nasional - Kementerian Pendidikan Dasar...",
+          "bm25_rank": 1,
+          "bm25_score": 11.4588,
+          "semantic_rank": 1,
+          "semantic_score": 0.5673
+        },
+        {
+          "rank": 2,
+          "doc_id": "D11",
+          "title": "Sejarah ilmu",
+          "url": "https://id.wikipedia.org/wiki/Sejarah_ilmu",
+          "score": 0.02967,
+          "is_relevant": false,
+          "snippet": "...u adalah kajian tentang sejarah perkembangan ilmu dan pengetahuan ilmiah, termasuk ilmu alam dan ilmu sosial. (sejarah seni dan humaniora disebut sebagai sejarah filologi) Dari abad ke-18 sampai akhir abad ke-20, sejarah sains, khususnya il...",
+          "bm25_rank": 10,
+          "bm25_score": 4.2929,
+          "semantic_rank": 5,
+          "semantic_score": 0.4537
+        },
+        {
+          "rank": 3,
+          "doc_id": "D8",
+          "title": "Institut Sains dan Teknologi Terpadu Surabaya",
+          "url": "https://id.wikipedia.org/wiki/Institut_Sains_dan_Teknologi_Terpadu_Surabaya",
+          "score": 0.028125,
+          "is_relevant": false,
+          "snippet": "Institut Sains dan Teknologi Terpadu Surabaya (ISTTS) adalah Perguruan Tinggi dengan 2 fakultas yaitu Fakultas Teknik dan Fakultas Desain dengan 9 program studi: 1 program diploma 3, 7 program sarjana, dan 1 program magister. 9 Program stud...",
+          "bm25_rank": 20,
+          "bm25_score": 3.2924,
+          "semantic_rank": 4,
+          "semantic_score": 0.4637
+        },
+        {
+          "rank": 4,
+          "doc_id": "D42",
+          "title": "Institut Riset Antariksa Nasional",
+          "url": "https://id.wikipedia.org/wiki/Institut_Riset_Antariksa_Nasional",
+          "score": 0.02773,
+          "is_relevant": false,
+          "snippet": "...alah satu unit dari Kementerian Sains, Teknologi, dan Inovasi Brasil, yang bertujuan adalah membina penelitian ilmiah dan aplikasi teknologi dan personel yang berkualifikasi di bidang ruang dan ilmu atmosfer, teknik ruang, dan teknologi rua...",
+          "bm25_rank": 5,
+          "bm25_score": 5.6034,
+          "semantic_rank": 21,
+          "semantic_score": 0.348
+        },
+        {
+          "rank": 5,
+          "doc_id": "D76",
+          "title": "SMK Negeri 3 Kota Tangerang",
+          "url": "https://id.wikipedia.org/wiki/SMK_Negeri_3_Kota_Tangerang",
+          "score": 0.027623,
+          "is_relevant": false,
+          "snippet": "SMK Negeri 3 Kota Tangerang, merupakan salah satu Sekolah Menengah Kejuruan Negeri yang ada di Kota Tangerang Provinsi Banten, Indonesia. Sama dengan SMA pada umumnya di Indonesia masa pendidikan sekolah di SMK Negeri 3 Kota Tangerang ditem...",
+          "bm25_rank": 2,
+          "bm25_score": 9.4615,
+          "semantic_rank": 27,
+          "semantic_score": 0.3368
+        }
+      ]
+    }
+  },
+  "Q15": {
+    "query": "mengolah dan mengawetkan hasil pertanian menjadi bahan konsumsi",
+    "query_type": "semantik_parafrase",
+    "relevant_doc_ids": [
+      "D51"
+    ],
+    "criteria": "Dokumen yang membahas aplikasi ilmu dan teknologi pangan pada produk pertanian",
+    "results_top5": {
+      "tfidf": [
+        {
+          "rank": 1,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 0.168008,
+          "is_relevant": true,
+          "snippet": "..., pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang diolah maupun tidak diolah yang bersifat baik, aman, dan bergizi. Da..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D52",
+          "title": "Robotika di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Robotika_di_Indonesia",
+          "score": 0.11474,
+          "is_relevant": false,
+          "snippet": "...jalankan tugas-tugas fisik, baik di bawah kendali dan pengawasan manusia, ataupun yang dijalankan dengan serangkaian program yang telah didefinisikan terlebih dahulu atau kecerdasan buatan; tidak saja dibidang sains, tetapi juga di berbagai..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D114",
+          "title": "Bahan baku",
+          "url": "https://id.wikipedia.org/wiki/Bahan_baku",
+          "score": 0.102413,
+          "is_relevant": false,
+          "snippet": "Bahan baku atau barang mentah adalah bahan yang dibeli dan digunakan dalam membuat produk akhir barang jadi yang akan dijual kepada konsumen. Bahan baku belum mengalami proses pengolahan sama sekali. Contoh bahan baku dalam hal makanan adal..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 0.075988,
+          "is_relevant": false,
+          "snippet": "...komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompok maupun masyarakat dan komputer (bahasa Inggris: to compute) merupakan alat yang digunakan untuk m..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D55",
+          "title": "AVO Innovation & Technology",
+          "url": "https://id.wikipedia.org/wiki/AVO_Innovation_%26_Technology",
+          "score": 0.045206,
+          "is_relevant": false,
+          "snippet": "...da yang masuk daftar Forbes 30 Under 30 Asia 2020 dan telah mengeluarkan beberapa produk kecantikan yang berkelas dengan label Avoskin yang terkenal dalam menggunakan bahan-bahan alami, yakni minyak esensial. PT AVO Innovation Technology be..."
+        }
+      ],
+      "bm25": [
+        {
+          "rank": 1,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 13.701131,
+          "is_relevant": true,
+          "snippet": "..., pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang diolah maupun tidak diolah yang bersifat baik, aman, dan bergizi. Da..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D52",
+          "title": "Robotika di Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Robotika_di_Indonesia",
+          "score": 7.757723,
+          "is_relevant": false,
+          "snippet": "...jalankan tugas-tugas fisik, baik di bawah kendali dan pengawasan manusia, ataupun yang dijalankan dengan serangkaian program yang telah didefinisikan terlebih dahulu atau kecerdasan buatan; tidak saja dibidang sains, tetapi juga di berbagai..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D120",
+          "title": "Etika komputer",
+          "url": "https://id.wikipedia.org/wiki/Etika_komputer",
+          "score": 5.008717,
+          "is_relevant": false,
+          "snippet": "...komputer berasal dari dua suku kata, yaitu etika (bahasa Yunani: ethos) adalah adat istiadat atau kebiasaan yang baik dalam individu, kelompok maupun masyarakat dan komputer (bahasa Inggris: to compute) merupakan alat yang digunakan untuk m..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D114",
+          "title": "Bahan baku",
+          "url": "https://id.wikipedia.org/wiki/Bahan_baku",
+          "score": 4.901591,
+          "is_relevant": false,
+          "snippet": "Bahan baku atau barang mentah adalah bahan yang dibeli dan digunakan dalam membuat produk akhir barang jadi yang akan dijual kepada konsumen. Bahan baku belum mengalami proses pengolahan sama sekali. Contoh bahan baku dalam hal makanan adal..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D55",
+          "title": "AVO Innovation & Technology",
+          "url": "https://id.wikipedia.org/wiki/AVO_Innovation_%26_Technology",
+          "score": 3.929256,
+          "is_relevant": false,
+          "snippet": "...da yang masuk daftar Forbes 30 Under 30 Asia 2020 dan telah mengeluarkan beberapa produk kecantikan yang berkelas dengan label Avoskin yang terkenal dalam menggunakan bahan-bahan alami, yakni minyak esensial. PT AVO Innovation Technology be..."
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 0.521811,
+          "is_relevant": true,
+          "snippet": "..., pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang diolah maupun tidak diolah yang bersifat baik, aman, dan bergizi. Da..."
+        },
+        {
+          "rank": 2,
+          "doc_id": "D114",
+          "title": "Bahan baku",
+          "url": "https://id.wikipedia.org/wiki/Bahan_baku",
+          "score": 0.481185,
+          "is_relevant": false,
+          "snippet": "Bahan baku atau barang mentah adalah bahan yang dibeli dan digunakan dalam membuat produk akhir barang jadi yang akan dijual kepada konsumen. Bahan baku belum mengalami proses pengolahan sama sekali. Contoh bahan baku dalam hal makanan adal..."
+        },
+        {
+          "rank": 3,
+          "doc_id": "D124",
+          "title": "Daur ulang",
+          "url": "https://id.wikipedia.org/wiki/Daur_ulang",
+          "score": 0.43856,
+          "is_relevant": false,
+          "snippet": "Daur ulang adalah proses untuk menjadikan suatu bahan bekas menjadi bahan baru dengan tujuan mencegah adanya sampah yang sebenarnya dapat menjadi sesuatu yang berguna, mengurangi penggunaan bahan baku yang baru, mengurangi penggunaan energi..."
+        },
+        {
+          "rank": 4,
+          "doc_id": "D92",
+          "title": "Kementerian Koordinator Bidang Pangan Republik Indonesia",
+          "url": "https://id.wikipedia.org/wiki/Kementerian_Koordinator_Bidang_Pangan_Republik_Indonesia",
+          "score": 0.345003,
+          "is_relevant": false,
+          "snippet": "Kementerian Koordinator Bidang Pangan Republik Indonesia (disingkat Kemenko Pangan) adalah kementerian dalam Pemerintah Indonesia yang membidangi koordinasi dan sinkronisasi penyiapan dan penyusunan kebijakan serta pelaksanaannya di bidang..."
+        },
+        {
+          "rank": 5,
+          "doc_id": "D105",
+          "title": "Bangunan hijau",
+          "url": "https://id.wikipedia.org/wiki/Bangunan_hijau",
+          "score": 0.319458,
+          "is_relevant": false,
+          "snippet": "...n pelayanan umum, atau menyelesaikan masalah yang menjadi tanggung jawab pemerintah setempat. Bangunan hijau (juga dikenal sebagai konstruksi hijau atau bangunan berkelanjutan) mengarah pada struktur dan pemakaian proses yang bertanggung ja..."
+        }
+      ],
+      "hybrid": [
+        {
+          "rank": 1,
+          "doc_id": "D51",
+          "title": "Teknologi pangan",
+          "url": "https://id.wikipedia.org/wiki/Teknologi_pangan",
+          "score": 0.032787,
+          "is_relevant": true,
+          "snippet": "..., pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang diolah maupun tidak diolah yang bersifat baik, aman, dan bergizi. Da...",
+          "bm25_rank": 1,
+          "bm25_score": 13.7011,
+          "semantic_rank": 1,
+          "semantic_score": 0.5218
+        },
+        {
+          "rank": 2,
+          "doc_id": "D114",
+          "title": "Bahan baku",
+          "url": "https://id.wikipedia.org/wiki/Bahan_baku",
+          "score": 0.031754,
+          "is_relevant": false,
+          "snippet": "Bahan baku atau barang mentah adalah bahan yang dibeli dan digunakan dalam membuat produk akhir barang jadi yang akan dijual kepada konsumen. Bahan baku belum mengalami proses pengolahan sama sekali. Contoh bahan baku dalam hal makanan adal...",
+          "bm25_rank": 4,
+          "bm25_score": 4.9016,
+          "semantic_rank": 2,
+          "semantic_score": 0.4812
+        },
+        {
+          "rank": 3,
+          "doc_id": "D124",
+          "title": "Daur ulang",
+          "url": "https://id.wikipedia.org/wiki/Daur_ulang",
+          "score": 0.030579,
+          "is_relevant": false,
+          "snippet": "Daur ulang adalah proses untuk menjadikan suatu bahan bekas menjadi bahan baru dengan tujuan mencegah adanya sampah yang sebenarnya dapat menjadi sesuatu yang berguna, mengurangi penggunaan bahan baku yang baru, mengurangi penggunaan energi...",
+          "bm25_rank": 8,
+          "bm25_score": 3.4126,
+          "semantic_rank": 3,
+          "semantic_score": 0.4386
+        },
+        {
+          "rank": 4,
+          "doc_id": "D131",
+          "title": "Kadaster",
+          "url": "https://id.wikipedia.org/wiki/Kadaster",
+          "score": 0.030303,
+          "is_relevant": false,
+          "snippet": "...ingan-kepentingan atas tanah, yaitu hak, batasan, dan tanggung jawab dalam bentuk uraian geometrik (peta) dan daftar-daftar di suatu pemerintahan. Secara umum, kadaster dimaksudkan untuk pengelolaan hak atas tanah, nilai tanah, dan pemanfaa...",
+          "bm25_rank": 6,
+          "bm25_score": 3.5599,
+          "semantic_rank": 6,
+          "semantic_score": 0.3013
+        },
+        {
+          "rank": 5,
+          "doc_id": "D105",
+          "title": "Bangunan hijau",
+          "url": "https://id.wikipedia.org/wiki/Bangunan_hijau",
+          "score": 0.028205,
+          "is_relevant": false,
+          "snippet": "...n pelayanan umum, atau menyelesaikan masalah yang menjadi tanggung jawab pemerintah setempat. Bangunan hijau (juga dikenal sebagai konstruksi hijau atau bangunan berkelanjutan) mengarah pada struktur dan pemakaian proses yang bertanggung ja...",
+          "bm25_rank": 18,
+          "bm25_score": 1.9066,
+          "semantic_rank": 5,
+          "semantic_score": 0.3195
+        }
+      ]
+    }
+  }
+}

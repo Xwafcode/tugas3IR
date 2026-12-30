@@ -1,0 +1,83 @@
+{
+  "avgdl": 104.24,
+  "tok_min": 65,
+  "tok_median": 152.5,
+  "tok_mean": 204.78,
+  "tok_max": 1250,
+  "tok_over_128": 92,
+  "df_idf_rows": [
+    {
+      "raw": "indonesia",
+      "stemmed": "indonesia",
+      "df": 74,
+      "idf_tfidf": 1.6592,
+      "idf_bm25": 0.6659
+    },
+    {
+      "raw": "teknologi",
+      "stemmed": "teknologi",
+      "df": 64,
+      "idf_tfidf": 1.8023,
+      "idf_bm25": 0.8101
+    },
+    {
+      "raw": "sains",
+      "stemmed": "sains",
+      "df": 42,
+      "idf_tfidf": 2.2155,
+      "idf_bm25": 1.2272
+    },
+    {
+      "raw": "universitas",
+      "stemmed": "universitas",
+      "df": 29,
+      "idf_tfidf": 2.5755,
+      "idf_bm25": 1.5923
+    },
+    {
+      "raw": "olimpiade",
+      "stemmed": "olimpiade",
+      "df": 2,
+      "idf_tfidf": 4.8781,
+      "idf_bm25": 4.0604
+    },
+    {
+      "raw": "antariksa",
+      "stemmed": "antariksa",
+      "df": 5,
+      "idf_tfidf": 4.185,
+      "idf_bm25": 3.272
+    },
+    {
+      "raw": "etika",
+      "stemmed": "etika",
+      "df": 3,
+      "idf_tfidf": 4.5904,
+      "idf_bm25": 3.724
+    },
+    {
+      "raw": "nasional",
+      "stemmed": "nasional",
+      "df": 30,
+      "idf_tfidf": 2.5427,
+      "idf_bm25": 1.559
+    }
+  ],
+  "wtl": {
+    "sem_vs_bm25": {
+      "t2": "0 / 5 / 5",
+      "para": "3 / 2 / 0",
+      "all": "3 / 7 / 5"
+    },
+    "hyb_vs_bm25": {
+      "t2": "0 / 7 / 3",
+      "para": "2 / 3 / 0",
+      "all": "2 / 10 / 3"
+    },
+    "hyb_vs_sem": {
+      "t2": "4 / 6 / 0",
+      "para": "0 / 3 / 2",
+      "all": "4 / 9 / 2"
+    }
+  }
+}

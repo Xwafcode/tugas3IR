@@ -1,0 +1,62 @@
+name: Keep Streamlit Alive
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping-streamlit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Visit and wake Streamlit app
+        env:
+          STREAMLIT_APP_URL: ${{ vars.STREAMLIT_APP_URL || 'https://tugas3ir.streamlit.app/' }}
+        run: |
+          python - <<'EOF'
+          import os
+          import sys
+          import time
+          from playwright.sync_api import sync_playwright
+
+          url = os.environ["STREAMLIT_APP_URL"].strip()
+          print(f"Checking: {url}")
+
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              page = browser.new_page()
+              page.goto(url, wait_until="domcontentloaded", timeout=60000)
+              time.sleep(8)
+
+              wake_selectors = [
+                  'button:has-text("Yes, get this app back up")',
+                  'button:has-text("Wake up")',
+                  'button:has-text("Get this app back up")',
+              ]
+              for sel in wake_selectors:
+                  btn = page.locator(sel)
+                  if btn.count() > 0 and btn.first.is_visible():
+                      print(f"App was sleeping, clicking wake button: {sel}")
+                      btn.first.click()
+                      time.sleep(25)
+                      break
+
+              body_text = page.locator("body").inner_text(timeout=30000)
+              print("Page title:", page.title())
+              print("Body sample:", body_text[:300].replace("\n", " "))
+              browser.close()
+          EOF

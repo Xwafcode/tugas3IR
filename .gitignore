@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.chrome_pdf_profile/
+*.tmp
+LAPORAN_TUGAS3_TKI.html
+src/__pycache__/

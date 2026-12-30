@@ -1,0 +1,61 @@
+query_id,query,query_type,num_relevant,method,mrr_full,map_full,precision@5,recall@5,f1@5,mrr@5,map@5,precision@10,recall@10,f1@10,mrr@10,map@10
+Q1,sains dan teknologi indonesia,tugas2_original,5,tfidf,1.0,0.8434782608695652,0.8,0.8,0.8000000000000002,1.0,0.8,0.4,0.8,0.5333333333333333,1.0,0.8
+Q1,sains dan teknologi indonesia,tugas2_original,5,bm25,1.0,0.8526315789473685,0.8,0.8,0.8000000000000002,1.0,0.8,0.4,0.8,0.5333333333333333,1.0,0.8
+Q1,sains dan teknologi indonesia,tugas2_original,5,semantic,0.5,0.3748366013071895,0.4,0.4,0.4000000000000001,0.5,0.2333333333333333,0.3,0.6,0.4,0.5,0.29999999999999993
+Q1,sains dan teknologi indonesia,tugas2_original,5,hybrid,1.0,0.7633333333333333,0.6,0.6,0.6,1.0,0.6,0.4,0.8,0.5333333333333333,1.0,0.6799999999999999
+Q2,kampus teknologi bandung,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q2,kampus teknologi bandung,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q2,kampus teknologi bandung,tugas2_original,1,semantic,0.1111111111111111,0.1111111111111111,0.0,0.0,0.0,0.0,0.0,0.1,1.0,0.18181818181818182,0.1111111111111111,0.1111111111111111
+Q2,kampus teknologi bandung,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q3,institut teknologi sumatera lampung,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q3,institut teknologi sumatera lampung,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q3,institut teknologi sumatera lampung,tugas2_original,1,semantic,0.5,0.5,0.2,1.0,0.33333333333333337,0.5,0.5,0.1,1.0,0.18181818181818182,0.5,0.5
+Q3,institut teknologi sumatera lampung,tugas2_original,1,hybrid,0.5,0.5,0.2,1.0,0.33333333333333337,0.5,0.5,0.1,1.0,0.18181818181818182,0.5,0.5
+Q4,olimpiade sains nasional,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q4,olimpiade sains nasional,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q4,olimpiade sains nasional,tugas2_original,1,semantic,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q4,olimpiade sains nasional,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q5,universitas sains dan teknologi wuhan,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q5,universitas sains dan teknologi wuhan,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q5,universitas sains dan teknologi wuhan,tugas2_original,1,semantic,0.125,0.125,0.0,0.0,0.0,0.0,0.0,0.1,1.0,0.18181818181818182,0.125,0.125
+Q5,universitas sains dan teknologi wuhan,tugas2_original,1,hybrid,0.3333333333333333,0.3333333333333333,0.2,1.0,0.33333333333333337,0.3333333333333333,0.3333333333333333,0.1,1.0,0.18181818181818182,0.3333333333333333,0.3333333333333333
+Q6,teknologi olahraga,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q6,teknologi olahraga,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q6,teknologi olahraga,tugas2_original,1,semantic,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q6,teknologi olahraga,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q7,sejarah ilmu pengetahuan,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q7,sejarah ilmu pengetahuan,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q7,sejarah ilmu pengetahuan,tugas2_original,1,semantic,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q7,sejarah ilmu pengetahuan,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q8,teknologi informasi universitas sumatera utara,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q8,teknologi informasi universitas sumatera utara,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q8,teknologi informasi universitas sumatera utara,tugas2_original,1,semantic,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q8,teknologi informasi universitas sumatera utara,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q9,fakultas ilmu komputer,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q9,fakultas ilmu komputer,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q9,fakultas ilmu komputer,tugas2_original,1,semantic,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q9,fakultas ilmu komputer,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q10,universitas islam negeri surabaya,tugas2_original,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q10,universitas islam negeri surabaya,tugas2_original,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q10,universitas islam negeri surabaya,tugas2_original,1,semantic,0.5,0.5,0.2,1.0,0.33333333333333337,0.5,0.5,0.1,1.0,0.18181818181818182,0.5,0.5
+Q10,universitas islam negeri surabaya,tugas2_original,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q11,pesawat luar angkasa dan penelitian antariksa,semantik_parafrase,5,tfidf,1.0,0.8766666666666666,0.8,0.8,0.8000000000000002,1.0,0.71,0.5,1.0,0.6666666666666666,1.0,0.8766666666666666
+Q11,pesawat luar angkasa dan penelitian antariksa,semantik_parafrase,5,bm25,1.0,0.8528571428571429,0.8,0.8,0.8000000000000002,1.0,0.71,0.5,1.0,0.6666666666666666,1.0,0.8528571428571429
+Q11,pesawat luar angkasa dan penelitian antariksa,semantik_parafrase,5,semantic,1.0,0.9428571428571428,0.8,0.8,0.8000000000000002,1.0,0.8,0.5,1.0,0.6666666666666666,1.0,0.9428571428571428
+Q11,pesawat luar angkasa dan penelitian antariksa,semantik_parafrase,5,hybrid,1.0,0.9266666666666665,0.8,0.8,0.8000000000000002,1.0,0.76,0.5,1.0,0.6666666666666666,1.0,0.9266666666666665
+Q12,aturan moral dan tanggung jawab penggunaan komputer serta mesin,semantik_parafrase,2,tfidf,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q12,aturan moral dan tanggung jawab penggunaan komputer serta mesin,semantik_parafrase,2,bm25,1.0,0.6666666666666666,0.2,0.5,0.28571428571428575,1.0,0.5,0.2,1.0,0.33333333333333337,1.0,0.6666666666666666
+Q12,aturan moral dan tanggung jawab penggunaan komputer serta mesin,semantik_parafrase,2,semantic,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q12,aturan moral dan tanggung jawab penggunaan komputer serta mesin,semantik_parafrase,2,hybrid,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q13,pengolahan data angka secara kuantitatif dan statistika,semantik_parafrase,2,tfidf,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q13,pengolahan data angka secara kuantitatif dan statistika,semantik_parafrase,2,bm25,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q13,pengolahan data angka secara kuantitatif dan statistika,semantik_parafrase,2,semantic,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q13,pengolahan data angka secara kuantitatif dan statistika,semantik_parafrase,2,hybrid,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q14,lomba karya ilmiah dan riset pelajar sekolah,semantik_parafrase,2,tfidf,0.5,0.25,0.2,0.5,0.28571428571428575,0.5,0.25,0.1,0.5,0.16666666666666669,0.5,0.25
+Q14,lomba karya ilmiah dan riset pelajar sekolah,semantik_parafrase,2,bm25,1.0,0.5204081632653061,0.2,0.5,0.28571428571428575,1.0,0.5,0.1,0.5,0.16666666666666669,1.0,0.5
+Q14,lomba karya ilmiah dan riset pelajar sekolah,semantik_parafrase,2,semantic,1.0,1.0,0.4,1.0,0.5714285714285715,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0
+Q14,lomba karya ilmiah dan riset pelajar sekolah,semantik_parafrase,2,hybrid,1.0,0.6111111111111112,0.2,0.5,0.28571428571428575,1.0,0.5,0.2,1.0,0.33333333333333337,1.0,0.6111111111111112
+Q15,mengolah dan mengawetkan hasil pertanian menjadi bahan konsumsi,semantik_parafrase,1,tfidf,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q15,mengolah dan mengawetkan hasil pertanian menjadi bahan konsumsi,semantik_parafrase,1,bm25,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q15,mengolah dan mengawetkan hasil pertanian menjadi bahan konsumsi,semantik_parafrase,1,semantic,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0
+Q15,mengolah dan mengawetkan hasil pertanian menjadi bahan konsumsi,semantik_parafrase,1,hybrid,1.0,1.0,0.2,1.0,0.33333333333333337,1.0,1.0,0.1,1.0,0.18181818181818182,1.0,1.0

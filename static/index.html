@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SciSeek | Mesin Pencari Sains Semantik TKI Tugas 3</title>
+  <meta name="description" content="SciSeek adalah prototipe pencarian artikel sains berbasis Sentence Transformers, BM25, TF-IDF, dan Hybrid RRF pada 144 artikel Wikipedia Bahasa Indonesia.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2358CC02'/%3E%3Ccircle cx='14' cy='14' r='6' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3Cline x1='23' y1='23' x2='18.5' y2='18.5' stroke='%23ffffff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#beranda" aria-label="SciSeek Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </span>
+        <span class="brand-name">sciseek</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <button type="button" class="nav-tab is-active" data-view="search">Pencarian</button>
+        <button type="button" class="nav-tab" data-view="compare">Bandingkan</button>
+        <button type="button" class="nav-tab" data-view="eval">Evaluasi</button>
+      </nav>
+
+      <div class="topbar-status" aria-live="polite">
+        <span class="streak-pill" id="session-counter" title="Jumlah pencarian pada sesi ini">
+          <span class="streak-num" id="streak-count">0</span>
+          <span class="streak-label">pencarian</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap" id="beranda">
+    <section class="hero" id="hero-section">
+      <div class="hero-copy">
+        <h1 class="hero-title">Cari berita sains</h1>
+
+        <form class="search-shell" id="search-form" novalidate>
+          <label for="query-input" class="input-label">Pertanyaan atau kata kunci</label>
+          <div class="search-row">
+            <input
+              id="query-input"
+              class="search-input"
+              type="text"
+              autocomplete="off"
+              placeholder="Contoh: lomba karya ilmiah dan riset pelajar sekolah"
+              value="lomba karya ilmiah dan riset pelajar sekolah"
+            >
+            <button type="submit" class="btn-primary" id="search-btn">Cari</button>
+          </div>
+          <p class="input-error" id="input-error" role="alert" hidden>Ketik minimal satu kata kunci untuk memulai pencarian.</p>
+        </form>
+
+        <div class="chip-strip" id="quick-chips" aria-label="Contoh pertanyaan cepat"></div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="scene-stage" id="duolingo-scene" role="img" aria-label="Ilustrasi animasi SciSeek: peneliti berambut ungu memegang labu hijau, peneliti berhijab memeriksa tablet gelombang vektor dengan mikroskop biru">
+          <div class="scene-float">
+            <img
+              src="/static/assets/sciseek_scene.png"
+              alt="Ilustrasi dua peneliti sains SciSeek mengamati gelombang vektor pada tablet dengan labu hijau dan mikroskop biru"
+              class="scene-img"
+              width="960"
+              height="822"
+            >
+            <svg class="scene-fx" viewBox="0 0 960 822" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="beam-grad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#58CC02" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="#58CC02" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+
+              <g class="fx-bubbles">
+                <circle class="bubble bubble-1" cx="79" cy="242" r="9.5" fill="#58CC02"/>
+                <circle class="bubble bubble-2" cx="68" cy="252" r="6" fill="#7CE42A"/>
+                <circle class="bubble bubble-3" cx="92" cy="249" r="5.5" fill="#46A302"/>
+              </g>
+
+              <polygon class="lens-beam" points="540,368 588,392 496,522 396,472" fill="url(#beam-grad)" opacity="0"/>
+
+              <g class="fx-pulses">
+                <circle class="pulse-dot pd-1" cx="322" cy="512" r="5.5" fill="#4BAEFF"/>
+                <circle class="pulse-dot pd-2" cx="410" cy="558" r="6.5" fill="#58CC02"/>
+                <circle class="pulse-dot pd-3" cx="478" cy="596" r="5" fill="#1C7ED6"/>
+              </g>
+            </svg>
+          </div>
+          <div class="scene-ground-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view-panel is-active" id="view-search" aria-label="Hasil pencarian tunggal">
+      <div class="controls-bar">
+        <div class="method-group" role="tablist" aria-label="Pilih metode pencarian">
+          <button type="button" class="pill-btn is-selected" data-method="semantic" role="tab" aria-selected="true">Semantic Search</button>
+          <button type="button" class="pill-btn" data-method="hybrid" role="tab" aria-selected="false">Hybrid RRF</button>
+          <button type="button" class="pill-btn" data-method="bm25" role="tab" aria-selected="false">BM25</button>
+          <button type="button" class="pill-btn" data-method="tfidf" role="tab" aria-selected="false">TF-IDF</button>
+        </div>
+
+        <div class="topk-control">
+          <label for="topk-select" class="topk-label">Tampilkan</label>
+          <select id="topk-select" class="topk-select">
+            <option value="5" selected>5 hasil</option>
+            <option value="8">8 hasil</option>
+            <option value="10">10 hasil</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-meta" id="results-meta" aria-live="polite"></div>
+      <div class="results-list" id="results-list"></div>
+    </section>
+
+    <section class="view-panel" id="view-compare" aria-label="Perbandingan empat metode" hidden>
+      <div class="section-head">
+        <h2 class="section-title">Perbandingan peringkat empat metode</h2>
+        <p class="section-desc">Setiap metode membaca query dan 144 dokumen yang sama. Dokumen yang muncul di lebih dari satu metode diberi penanda kesepakatan.</p>
+      </div>
+      <div class="results-meta" id="compare-meta" aria-live="polite"></div>
+      <div class="compare-grid" id="compare-grid"></div>
+    </section>
+
+    <section class="view-panel" id="view-eval" aria-label="Evaluasi model" hidden>
+      <div class="section-head">
+        <h2 class="section-title">Hasil evaluasi pada 15 query uji</h2>
+        <p class="section-desc">Pilih kelompok query untuk melihat perbedaan performa antara query kata kunci eksak Tugas 2 dan query parafrase semantik.</p>
+      </div>
+
+      <div class="method-group eval-switch" role="tablist" aria-label="Kelompok query evaluasi">
+        <button type="button" class="pill-btn is-selected" data-subset="all" role="tab" aria-selected="true">Semua (15 query)</button>
+        <button type="button" class="pill-btn" data-subset="t2" role="tab" aria-selected="false">Asli Tugas 2 (10)</button>
+        <button type="button" class="pill-btn" data-subset="semantic_subset" role="tab" aria-selected="false">Parafrase (5)</button>
+      </div>
+
+      <div class="eval-bars" id="eval-bars"></div>
+
+      <div class="table-card">
+        <table class="eval-table" id="eval-table">
+          <thead>
+            <tr>
+              <th>Metode</th>
+              <th class="num">Precision@5</th>
+              <th class="num">Recall@5</th>
+              <th class="num">MRR@5</th>
+              <th class="num">MAP@5</th>
+              <th class="num">Recall@10</th>
+              <th class="num">MAP@10</th>
+            </tr>
+          </thead>
+          <tbody id="eval-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="spec-grid" id="system-specs"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Tugas 3 Temu Kembali Informasi. Koleksi Wikipedia Bahasa Indonesia (144 dokumen) dengan model <code>paraphrase-multilingual-MiniLM-L12-v2</code>.</p>
+      <p class="footer-note">Sistem menghitung kedekatan vektor dengan cosine similarity, bukan memahami makna seperti manusia.</p>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
